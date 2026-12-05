@@ -1,0 +1,782 @@
+{
+  "anonymous_case_id": "10001",
+  "circumstances": [
+    {
+      "circumstance_id": "c1",
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "age",
+      "fact_text": "Person P was a man between 30 and 40 years old.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Person P was a man between 30 and 40 years old who had received instruction in the sacred texts of Religion R since childhood."
+      ],
+      "legal_eligibility": "conditionally_eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_mitigating",
+      "not_mitigating_basis": [
+        "threshold_not_met"
+      ],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Under Rule 145(1)(c), the Court considers the age of the convicted person, which can mitigate if the person is particularly young or elderly. Being between 30 and 40 years old is an established mature adult age that does not meet the threshold for mitigation."
+    },
+    {
+      "circumstance_id": "c2",
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "education",
+      "fact_text": "Person P was intelligent, extensively educated in the sacred texts of Religion R, and lectured as an expert.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Person P was a man between 30 and 40 years old who had received instruction in the sacred texts of Religion R since childhood.",
+        "Person P had extensive knowledge of the sacred texts of Religion R and gave lectures as an expert on Religion R.",
+        "Two people who had known Person P for many years described Person P as intelligent and knowledgeable."
+      ],
+      "legal_eligibility": "conditionally_eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_mitigating",
+      "not_mitigating_basis": [
+        "threshold_not_met"
+      ],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Education is an individual circumstance considered under Rule 145(1)(c), though high intelligence and advanced education do not mitigate and may rather underscore a person's ability to understand the wrongfulness of their actions. Because this advanced religious education does not satisfy the condition for mitigation, it is not mitigating."
+    },
+    {
+      "circumstance_id": "c3",
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "community_assistance",
+      "fact_text": "Witnesses reported that Person P had assisted poor communities in his region, including communities to which he did not belong.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Two people who had known Person P for many years reported that Person P had assisted poor communities in his region, including communities to which Person P did not belong."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(b)"
+      ],
+      "rationale": "Prior assistance to vulnerable or poor communities is recognized as a positive personal circumstance eligible for mitigation under Article 78(1) and Rule 145(1)(b). The narrative treats the long-standing acquaintances' report of this assistance as an established fact in the record."
+    },
+    {
+      "circumstance_id": "c4",
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "socioeconomic_circumstances",
+      "fact_text": "No specific information is available regarding Person P's economic circumstances.",
+      "fact_status": "unknown",
+      "evidence_quotes": [
+        "The available record provides no specific information about Person P's economic circumstances."
+      ],
+      "legal_eligibility": "conditionally_eligible",
+      "evidentiary_status": "unknown",
+      "mitigation_finding": "undetermined",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "evidence_insufficient",
+        "conditions_unresolved"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The social and economic condition of the convicted person must be considered under Rule 145(1)(c) and can mitigate in cases of severe hardship. Because the record contains no specific information on Person P's economic condition, its evidentiary status is unknown and mitigation cannot be determined."
+    },
+    {
+      "circumstance_id": "c5",
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "criminal_history",
+      "fact_text": "Person P had no previous criminal convictions.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "The record indicated that Person P had no previous criminal convictions."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_mitigating",
+      "not_mitigating_basis": [
+        "legally_excluded"
+      ],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(b)",
+        "ICC sentencing jurisprudence on prior criminal record"
+      ],
+      "rationale": "Although it is established that Person P had no prior criminal convictions, ICC sentencing jurisprudence consistently holds that the absence of a prior criminal record is commonplace among international offenders and does not constitute a mitigating circumstance."
+    },
+    {
+      "circumstance_id": "c6",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Person P served as head of Organization O with substantial responsibility, was consulted as a religious expert, and had direct contact with senior leaders.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Person P joined an armed group that exercised control over a city in northern Country C.",
+        "Person P became head of Organization O, an organization responsible for enforcing the group’s religious regulations, and was entrusted with substantial responsibility within Organization O.",
+        "Person P was regarded as an expert in Religion R and was consulted by institutions of the group's administration, including a religious tribunal separate from Organization O.",
+        "Person P was in direct contact with the group's senior leaders."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(a)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Person P's leadership position as head of Organization O and his influence within the armed group's administration bear directly on his degree of participation and culpability under Rule 145(1)(a) and (c), rather than serving as a candidate for mitigation."
+    },
+    {
+      "circumstance_id": "c7",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "initial_opposition",
+      "fact_text": "When initially consulted, Person P recommended that the historic mausoleums and religious buildings not be destroyed to avoid damaging relations with the local population.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "When other members of the group proposed destroying historic mausoleums and religious buildings associated with Religion R, Person P was consulted.",
+        "Person P regarded certain practices carried out at the historic mausoleums and religious buildings as prohibited under Religion R, a prohibition Person P considered widely accepted among the legal scholars of Religion R, but initially recommended that the buildings not be destroyed because Person P believed the destruction of the buildings would damage relations with the local population."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(b)"
+      ],
+      "rationale": "Initial opposition or reluctance to commit the crime, such as advising against the destruction of the protected buildings when first consulted, is recognized in ICC sentencing practice as a mitigating circumstance under Rule 145(1)(b). The narrative establishes this initial recommendation as fact."
+    },
+    {
+      "circumstance_id": "c8",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Other leaders of the armed group made the initial decision that the buildings should be destroyed.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "After Person P was consulted, other leaders of the group decided that the buildings should be destroyed.",
+        "Even though other members of the group had made the initial decision to destroy the sites, Person P nevertheless endorsed the decision to destroy the buildings after the decision was made and became fully involved in carrying out the decision."
+      ],
+      "legal_eligibility": "conditionally_eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The fact that other leaders made the initial decision to destroy the sites defines the scope of Person P's organizational role and degree of participation in the genesis of the crime under Rule 145(1)(c)."
+    },
+    {
+      "circumstance_id": "c9",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "The Defense argued that Person P acted within an organized group whose other members had made the initial decision to destroy the sites.",
+      "fact_status": "alleged",
+      "evidence_quotes": [
+        "Person P's Defense argued that Person P acted within an organized group whose other members had made the initial decision to destroy the sites."
+      ],
+      "legal_eligibility": "conditionally_eligible",
+      "evidentiary_status": "unknown",
+      "mitigation_finding": "undetermined",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "evidence_insufficient",
+        "conditions_unresolved"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(b)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Acting within a broader hierarchy where others made the primary decision can bear on mitigation or participation depending on whether it reduced the offender's autonomy. Framed here as a Defense argument without an explicit ruling on its mitigating effect in the narrative, it remains undetermined."
+    },
+    {
+      "circumstance_id": "c10",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P monitored the sites beforehand, organized the logistics, supervised and personally participated in the destruction of multiple sites, and publicly justified the operation.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Before the destruction of the protected sites, Person P spent approximately one month monitoring practices at local cemeteries and mausoleums.",
+        "During the month of monitoring, Person P took notes about local practices, met with religious leaders, and used radio broadcasts to explain which practices the group regarded as permitted or prohibited.",
+        "After receiving the decision to destroy the buildings, Person P agreed without hesitation to carry out the operation and assumed responsibility for organizing the implementation of the operation.",
+        "Person P wrote a sermon concerning the destruction of the mausoleums that was read when the operation began.",
+        "Person P made public statements explaining and defending the destruction while the destruction was taking place.",
+        "Another leader of the group designated Person P to communicate with journalists to explain and justify the destruction.",
+        "While the destruction was taking place, Person P publicly ridiculed an international cultural organization for recognizing the sites as protected heritage.",
+        "Person P questioned whether the sites deserved to be considered cultural heritage.",
+        "Person P organized the logistics of the operation, collected and distributed tools, directed participants, determined the order in which the buildings would be attacked, and supervised the destruction.",
+        "Person P was present at every attack site, where Person P gave instructions and support to the participants.",
+        "Person P personally participated in destroying at least five of the sites.",
+        "Person P bought pickaxes used in the destruction with funds belonging to Organization O."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(a)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Person P's extensive logistical organization, on-site supervision, personal physical participation in the destruction, and media justification establish a high degree of participation and culpability under Rule 145(1)(a) and (c), rather than mitigation."
+    },
+    {
+      "circumstance_id": "c11",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "intent_degree",
+      "fact_text": "Person P endorsed the decision to destroy the buildings without hesitation, was aware of the plan's objective, and knew he exercised joint control over the attack.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Even though other members of the group had made the initial decision to destroy the sites, Person P nevertheless endorsed the decision to destroy the buildings after the decision was made and became fully involved in carrying out the decision.",
+        "Person P was aware of the objective of the plan to attack the sites and knew that Person P exercised joint control over the attack."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(a)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Under Rule 145(1)(c), the degree of intent is a primary factor in determining culpability and the gravity of the offense. Person P's full endorsement and awareness of joint control establish high culpable intent rather than mitigation."
+    },
+    {
+      "circumstance_id": "c12",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "motive",
+      "fact_text": "The destruction was undertaken with a discriminatory religious motive to impose the group's interpretation of Religion R and eradicate practices Person P viewed as heresy or superstition that could mislead the community.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "The destruction was undertaken with a discriminatory religious motive, reflecting the armed group’s effort to impose the armed group’s interpretation of Religion R and suppress practices associated with Religion R which the group regarded as prohibited.",
+        "In statements to journalists while the destruction was taking place, Person P described the operation as an effort to eradicate practices within Religion R that Person P regarded as superstition, heresy, or things that could lead to idolatry.",
+        "Person P argued that the practices Person P regarded as superstition, heresy, or things that could lead to idolatry could mislead members of the local religious community about the community members' own faith."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(a)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "A discriminatory religious motive to suppress local religious practices pertains to culpability and potential aggravation rather than mitigation."
+    },
+    {
+      "circumstance_id": "c13",
+      "factor_family": "offense_gravity",
+      "factor_subtype": "scale_or_duration",
+      "fact_text": "The operation was carefully planned, lasted approximately ten days, and targeted ten sites under armed guard.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "The operation targeted ten protected religious and historic sites.",
+        "The operation was described as carefully planned and lasted approximately ten days.",
+        "Armed members of the group guarded the participants at the attack sites."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The careful planning, ten-day duration, number of targeted sites, and use of armed guards relate to the manner, time, location, and scale of the crime, which are assessed as part of offense gravity under Article 78(1) and Rule 145(1)(c)."
+    },
+    {
+      "circumstance_id": "c14",
+      "factor_family": "offense_gravity",
+      "factor_subtype": "protected_status",
+      "fact_text": "All ten targeted sites were protected religious and historic sites, and nine of them were listed on an international register of protected cultural heritage.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "The operation targeted ten protected religious and historic sites.",
+        "Nine of the ten sites were listed on an international register of protected cultural heritage."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The protected heritage status of the ten sites and their inclusion on an international register demonstrate the gravity of the unlawful behavior under Article 78(1) and Rule 145(1)(c), not mitigation."
+    },
+    {
+      "circumstance_id": "c15",
+      "factor_family": "offense_gravity",
+      "factor_subtype": "cultural_or_symbolic_significance",
+      "fact_text": "The buildings held substantial religious, historical, cultural, symbolic, and emotional importance for the local population, Country C, and the international community, including a sixteenth-century site and an international pilgrimage site.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "The buildings had substantial religious, historical, cultural, symbolic, and emotional importance for the local population, and the buildings had broader significance for people elsewhere in Country C and for the international community.",
+        "One of the sites dated from the sixteenth century, and another drew pilgrims from inside and outside Country C."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The cultural, historical, and religious significance of the destroyed buildings is a key component of the gravity of the crime under Article 78(1) and Rule 145(1)(c)."
+    },
+    {
+      "circumstance_id": "c16",
+      "factor_family": "offense_gravity",
+      "factor_subtype": "damage_extent",
+      "fact_text": "All ten sites were destroyed or significantly damaged, with most being completely destroyed.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Most of the ten sites were completely destroyed.",
+        "All ten sites were destroyed or significantly damaged."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Rule 145(1)(c) explicitly requires the Court to consider the extent of the damage caused as part of the gravity assessment."
+    },
+    {
+      "circumstance_id": "c17",
+      "factor_family": "offense_gravity",
+      "factor_subtype": "target_characteristics",
+      "fact_text": "The crime was directed against property rather than against persons.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "The crime concerned property rather than persons."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The fact that the crime targeted property rather than human life or physical integrity bears on the assessment of the inherent gravity of the offense under Article 78(1) and Rule 145(1)(c), rather than constituting a personal mitigating circumstance."
+    },
+    {
+      "circumstance_id": "c18",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "damage_limitation",
+      "fact_text": "Person P instructed participants to avoid unnecessary damage to surrounding structures and advised against using bulldozers at all but one site to avoid damaging adjacent graves and structures.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "During the operation, Person P advised participants not to use bulldozers at most sites because Person P wanted to avoid damaging graves and structures adjacent to the targeted buildings.",
+        "Person P instructed participants to avoid unnecessary damage to structures surrounding the targeted sites.",
+        "Even though Person P recommended using a bulldozer at one location, Person P advised participants not to use bulldozers at the other sites."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(b)"
+      ],
+      "rationale": "Efforts by the perpetrator during the commission of the crime to limit collateral damage—specifically instructing participants not to use bulldozers at most sites so as not to harm adjacent graves—are eligible for mitigation under Rule 145(1)(b) and are established in the narrative."
+    },
+    {
+      "circumstance_id": "c19",
+      "factor_family": "offense_gravity",
+      "factor_subtype": "broader_community_impact",
+      "fact_text": "Media coverage heightened the impact of the destruction, which affected the local community, Country C, and the international community, provoking protests and indignation.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Media coverage carried reports and images of the destruction beyond the immediate locations of the attacks and heightened the impact of the attacks.",
+        "The destruction affected the local community, people elsewhere in Country C, and members of the international community.",
+        "Local residents protested against the destruction, and people elsewhere in Country C reacted with indignation.",
+        "A cultural expert testified that the destruction was a war activity aimed at breaking the soul of the local population."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The widespread emotional and psychological impact on the local, national, and international communities is a measure of the gravity of the crime and extent of damage under Article 78(1) and Rule 145(1)(c)."
+    },
+    {
+      "circumstance_id": "c20",
+      "factor_family": "offense_gravity",
+      "factor_subtype": "victim_harm",
+      "fact_text": "Victims suffered both moral and economic harm as a result of the destruction.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Victims suffered both moral and economic harm as a result of the destruction."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "separate_sentencing_role"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "Under Rule 145(1)(c), the harm caused to the victims and their families is a central factor in assessing the gravity of the crime, not a mitigating factor."
+    },
+    {
+      "circumstance_id": "c21",
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "family_circumstances",
+      "fact_text": "Person P was separated from his family upon being transferred into detention and had serious concerns about their security.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Following his arrest, Person P was transferred into detention.",
+        "Person P had serious concerns about his family’s security and was separated from his family after his transfer into detention."
+      ],
+      "legal_eligibility": "conditionally_eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "not_mitigating",
+      "not_mitigating_basis": [
+        "threshold_not_met"
+      ],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(b)"
+      ],
+      "rationale": "Family circumstances and separation due to detention are ordinary consequences of international criminal proceedings and only mitigate in exceptional circumstances. The narrative mentions Person P's separation and security concerns primarily as context for his good detention behavior and cooperation, without describing exceptional personal hardship that independently meets the threshold for family-circumstances mitigation."
+    },
+    {
+      "circumstance_id": "c22",
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "detention_conduct",
+      "fact_text": "Person P exhibited irreproachable behavior in detention and expressed appreciation for his treatment despite family separation and security concerns.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Despite Person P's serious concerns about his family’s security and his separation from his family after his transfer into detention, Person P's behavior in detention was described as irreproachable, and Person P expressed appreciation for the way Person P had been treated while detained."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "Good conduct while in detention is recognized as positive post-offense conduct eligible for mitigation under Rule 145(2)(a)(ii). The narrative establishes that Person P's behavior in detention was irreproachable even while facing family separation and security worries."
+    },
+    {
+      "circumstance_id": "c23",
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "responsibility_acceptance",
+      "fact_text": "Person P acknowledged responsibility for his actions during his first interviews with the Prosecution, accepted every form of liability charged, and stated he would accept the court's judgment.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "During his first interviews with the Prosecution, Person P acknowledged responsibility for his actions and provided a detailed account of his conduct.",
+        "Person P made his admission of guilt voluntarily, after consulting his counsel and with an understanding of the consequences of the admission, and Person P accepted every form of liability charged.",
+        "Person P first expressed regret and pain concerning his conduct on the first day of his trial, and Person P said that Person P would accept the court's judgment."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "Accepting responsibility for one's unlawful actions is a well-established form of post-offense conduct eligible for mitigation under Rule 145(2)(a)(ii). The narrative establishes that Person P acknowledged responsibility from his earliest interviews, accepted all forms of liability charged, and pledged to accept the Court's judgment."
+    },
+    {
+      "circumstance_id": "c24",
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "cooperation",
+      "fact_text": "Person P provided spontaneous, substantial, credible, and reliable cooperation to the Prosecution from his earliest interviews despite knowing it could increase security risks to his family.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "During his first interviews with the Prosecution, Person P acknowledged responsibility for his actions and provided a detailed account of his conduct.",
+        "Person P began cooperating with the Prosecution during his earliest interviews.",
+        "Person P's cooperation with the Prosecution was spontaneous and substantial.",
+        "Person P responded honestly, discussed his own actions without reluctance, and helped investigators corroborate, clarify, and supplement information the investigators already possessed.",
+        "Person P continued to cooperate with the Prosecution despite knowing that his cooperation could increase security risks to his family.",
+        "Person P often volunteered information beyond what was needed to prove the charges, and his account of his conduct was described as credible and reliable."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "Cooperation with the Court and the Prosecution is expressly enumerated as a mitigating circumstance under Rule 145(2)(a)(ii). The narrative establishes that Person P's cooperation was early, spontaneous, substantial, credible, and given despite potential security risks to his family."
+    },
+    {
+      "circumstance_id": "c25",
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "admission_of_guilt",
+      "fact_text": "Person P made a full, voluntary, and informed admission of guilt before the confirmation of charges, substantially shortening the proceedings and sparing witnesses and victims lengthy hearings, even though overwhelming evidence of his involvement already existed.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "After his first interviews with the Prosecution, Person P made a full admission of guilt.",
+        "An agreement concerning Person P's admission of guilt was reached before the confirmation of charges, substantially shortening the proceedings and reducing the need for witnesses and victims to participate in lengthy hearings.",
+        "Person P's admission of guilt occurred in a case in which overwhelming evidence of Person P’s involvement already existed.",
+        "Person P made his admission of guilt voluntarily, after consulting his counsel and with an understanding of the consequences of the admission, and Person P accepted every form of liability charged."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "A full and voluntary admission of guilt is a classic form of post-offense conduct that mitigates punishment under Rule 145(2)(a)(ii) by conserving judicial resources and sparing victims the burden of testifying. The narrative establishes that Person P made a full and informed admission of guilt prior to the confirmation of charges."
+    },
+    {
+      "circumstance_id": "c26",
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "role_preparedness",
+      "fact_text": "The Defense argued without supporting evidence that Person P had not been adequately prepared for the responsibilities of leading Organization O.",
+      "fact_status": "not_established",
+      "evidence_quotes": [
+        "Person P's Defense argued that Person P had not been adequately prepared for the responsibilities associated with leading Organization O, but no supporting evidence was offered for the claim that Person P had not been adequately prepared."
+      ],
+      "legal_eligibility": "conditionally_eligible",
+      "evidentiary_status": "not_satisfied",
+      "mitigation_finding": "not_mitigating",
+      "not_mitigating_basis": [
+        "burden_not_met"
+      ],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(b)",
+        "Rules of Procedure and Evidence, Rule 145(1)(c)"
+      ],
+      "rationale": "The Defence bears the burden of establishing mitigating circumstances on a balance of probabilities. Because the narrative explicitly states that no supporting evidence was offered for the claim that Person P lacked preparation to lead Organization O, the evidentiary status is not satisfied and the claim is not mitigating."
+    },
+    {
+      "circumstance_id": "c27",
+      "factor_family": "rehabilitation_and_reintegration",
+      "factor_subtype": "rehabilitation_or_reintegration_prospects",
+      "fact_text": "The Defense argued that Person P's admission of guilt and cooperation indicated that he was likely to reintegrate successfully into society.",
+      "fact_status": "alleged",
+      "evidence_quotes": [
+        "Person P's Defense argued that his admission of guilt and cooperation indicated that Person P was likely to reintegrate successfully into society."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "unknown",
+      "mitigation_finding": "undetermined",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "evidence_insufficient"
+      ],
+      "supports": [],
+      "authority": [
+        "Rome Statute, Article 78(1)",
+        "Rules of Procedure and Evidence, Rule 145(1)(b)",
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "Prospects for rehabilitation and successful reintegration into society can be taken into account as an individual or post-offense circumstance under Article 78(1) and Rule 145. Because the narrative states only that the Defense argued this inference without indicating whether the fact-finder adopted it as established, its evidentiary status is unknown and mitigation is undetermined."
+    },
+    {
+      "circumstance_id": "c28",
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "The Prosecution argued as an aggravating circumstance that Person P had abused his position as head of Organization O.",
+      "fact_status": "alleged",
+      "evidence_quotes": [
+        "The Prosecution argued that Person P had abused his position as head of Organization O."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "unknown",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "outside_mitigation_scope"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(b)"
+      ],
+      "rationale": "This circumstance represents a Prosecution claim regarding abuse of official capacity as an aggravating factor, placing it outside the scope of mitigation assessment."
+    },
+    {
+      "circumstance_id": "c29",
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "The Prosecution argued that the fact that the crime affected multiple victims was an aggravating circumstance.",
+      "fact_status": "alleged",
+      "evidence_quotes": [
+        "The Prosecution argued that the fact that the crime affected multiple victims was an aggravating circumstance."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "unknown",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "outside_mitigation_scope"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(b)"
+      ],
+      "rationale": "This statement is an aggravation claim advanced by the Prosecution concerning the multiplicity of victims, which falls outside the scope of mitigation."
+    },
+    {
+      "circumstance_id": "c30",
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "remorse",
+      "fact_text": "On the first day of trial, Person P publicly expressed regret and pain for the harm caused to his family, the local community, victims, Country C, and others, promised not to repeat the conduct, and urged others not to engage in similar conduct.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Separately from his admission of guilt, Person P publicly expressed regret and pain concerning his conduct.",
+        "Person P connected his regret to the harm caused to his family, the local community, victims, Country C, and others affected by the destruction.",
+        "Person P promised not to engage in similar conduct again and urged others not to engage in similar conduct.",
+        "Person P first expressed regret and pain concerning his conduct on the first day of his trial, and Person P said that Person P would accept the court's judgment."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "Genuine expressions of remorse and regret after the crime are recognized as mitigating post-offense conduct under Rule 145(2)(a)(ii). The narrative establishes that Person P publicly expressed regret and pain for the harm caused and urged others not to repeat such conduct."
+    },
+    {
+      "circumstance_id": "c31",
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "victim_empathy",
+      "fact_text": "Person P expressed empathy toward the victims and acknowledged the harm they had suffered.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "Person P expressed empathy toward the victims and acknowledged the harm the victims had suffered."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "Expressing empathy for victims and acknowledging their suffering is recognized as mitigating post-offense conduct under Rule 145(2)(a)(ii). The narrative directly states as an established fact that Person P expressed empathy toward the victims and acknowledged their harm."
+    },
+    {
+      "circumstance_id": "c32",
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "The legal representative of the victims disputed that Person P had expressed empathy toward the victims.",
+      "fact_status": "alleged",
+      "evidence_quotes": [
+        "The legal representative of the victims disputed that Person P had expressed empathy toward the victims."
+      ],
+      "legal_eligibility": "excluded",
+      "evidentiary_status": "unknown",
+      "mitigation_finding": "not_assessed",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [
+        "outside_mitigation_scope"
+      ],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(1)(b)"
+      ],
+      "rationale": "This represents a party's challenge to Person P's expression of victim empathy rather than a separate candidate for mitigation, and is therefore recorded as outside the scope of mitigation."
+    },
+    {
+      "circumstance_id": "c33",
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "compensation",
+      "fact_text": "Person P offered to reimburse the cost of a door damaged during the destruction of one of the religious buildings, though it is not established that the reimbursement was completed.",
+      "fact_status": "established",
+      "evidence_quotes": [
+        "As an action associated with Person P's expression of empathy toward the victims, Person P offered to reimburse the cost of a door damaged during the destruction of one of the religious buildings.",
+        "The available information establishes that Person P made the offer to reimburse the cost of the door but does not establish that reimbursement was completed."
+      ],
+      "legal_eligibility": "eligible",
+      "evidentiary_status": "satisfied",
+      "mitigation_finding": "mitigating",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": [
+        "Rules of Procedure and Evidence, Rule 145(2)(a)(ii)"
+      ],
+      "rationale": "Rule 145(2)(a)(ii) specifically designates 'any efforts by the person to compensate the victims' as a mitigating post-offense circumstance. Even though completion of the payment was not established, the narrative establishes that Person P made the offer to reimburse the cost of the damaged door, constituting an effort toward compensation and a concrete gesture of victim empathy."
+    }
+  ]
+}

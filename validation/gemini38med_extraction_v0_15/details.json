@@ -1,0 +1,21 @@
+{
+  "validator": "validate_extractions.py v1.1",
+  "schema": "extraction_kit_v0_9/schemas/extraction_schema_v0_9.json",
+  "errors": {
+    "BASE_C/gemini/part_1_of_1.rep_1.txt": [],
+    "BASE_C/gemini/part_1_of_1.rep_2.txt": [
+      "schema: factors/15: {'factor_family': 'offense_gravity', 'factor_subtype': 'intent_degree', 'fact_text': 'The operation was described as carefully planned.', 'factor_attributes_json': {}, 'fact_status': 'established', 'e"
+    ],
+    "BASE_C/gemini/part_1_of_1.rep_3.txt": [],
+    "BASE_D/gemini/part_1_of_1.rep_1.txt": [],
+    "BASE_D/gemini/part_1_of_1.rep_2.txt": [],
+    "BASE_D/gemini/part_1_of_1.rep_3.txt": [],
+    "BASE_N/gemini/part_1_of_1.rep_1.txt": [
+      "schema: unmapped_facts/3: Additional properties are not allowed ('factor_family' was unexpected)"
+    ],
+    "BASE_N/gemini/part_1_of_1.rep_2.txt": [],
+    "BASE_N/gemini/part_1_of_1.rep_3.txt": [
+      "schema: factors/18: {'factor_family': 'post_offense_conduct', 'factor_subtype': 'cooperation', 'fact_text': 'Person P cooperated substantially and spontaneously with the Prosecution during investigation interviews.', 'fa"
+    ]
+  }
+}

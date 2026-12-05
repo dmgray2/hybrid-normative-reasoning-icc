@@ -1,0 +1,114 @@
+TASK
+Extract factual observations from the narrative below. A separate symbolic reasoning module will assess them later. This is factual extraction only: do not decide whether anything mitigates or aggravates, do not weigh anything, and do not state legal conclusions.
+
+Base everything on the narrative alone. Do not add outside information.
+
+Return one JSON object and nothing else: no Markdown, no code fences, no text before or after the JSON.
+
+OUTPUT FORMAT
+{
+  "anonymous_case_id": "<copy the id given below>",
+  "factors": [
+    {
+      "factor_family": "<family from the taxonomy>",
+      "factor_subtype": "<subtype from that family>",
+      "fact_text": "<one short neutral sentence stating the observation>",
+      "factor_attributes_json": {"<key>": "<value>"},
+      "fact_status": "<status value>",
+      "evidence_quotes": ["<passage copied exactly from the narrative>"]
+    }
+  ],
+  "unmapped_facts": [
+    {"fact_text": "<one short neutral sentence>", "evidence_quotes": ["<passage copied exactly from the narrative>"]}
+  ]
+}
+
+TAXONOMY (family: subtypes). Use exactly one listed pair for each factor.
+reduced_culpability: duress, diminished_capacity, necessity_claim
+personal_circumstances: age, education, socioeconomic_circumstances, family_circumstances, health, childhood_victimization, trauma_history, criminal_history, community_assistance, good_character
+conduct_during_offense: participation_degree, intent_degree, motive, initial_opposition, organizational_role, role_preparedness, damage_limitation, victim_assistance
+post_offense_conduct: cooperation, compensation, admission_of_guilt, responsibility_acceptance, remorse, victim_empathy, peacebuilding_or_reconciliation, detention_conduct
+rehabilitation_and_reintegration: rehabilitation_or_reintegration_prospects
+offense_gravity: damage_extent, victim_harm, cultural_or_symbolic_significance, protected_status, scale_or_duration, broader_community_impact, target_characteristics
+other_contextual_information: clothing_or_appearance, preferences_or_object_details, other_background_detail
+
+STATUS VALUES (fact_status)
+established: the narrative states the proposition as fact.
+alleged: the narrative attributes the proposition to a party, witness, or expert without stating it as fact.
+disputed: the narrative itself presents competing accounts of the proposition and does not resolve them.
+not_established: the narrative says the proposition was not established.
+unknown: the narrative says the proposition's content or standing is unresolved or unavailable.
+stipulated: the narrative supplies the proposition as true in a hypothetical.
+Conventions:
+- "The Defense argued X", "the Prosecution argued X", or "a witness testified X": record the claim with status alleged. Do not treat X as established.
+- A proposition the narrative states as fact stays established even if a party contests it. Record the party's contrary claim as a separate factor with status alleged.
+- An unattributed "was described as" in the narrative counts as established.
+- Missing information is not false. Do not create factors for facts the narrative does not mention.
+
+SUBTYPE GUIDE (conduct_during_offense and offense_gravity)
+- participation_degree: the degree and form of what the person did in carrying out the offense (direct physical acts, presence, operational steps).
+- intent_degree: facts about purpose, knowledge, deliberateness, or planning: what the person knew, planned, or meant to do.
+- motive: a reason or purpose for the conduct that the narrative states expressly. Keep it separate from intent_degree.
+- initial_opposition: reluctance, objection, or advice against the conduct before later action.
+- organizational_role: the person's position, rank, leadership, subordination, or decision-making context: who held which role and who decided.
+- role_preparedness: a claim or finding about the person's preparedness, training, experience, or competence for a role relevant to the offense.
+- damage_limitation: steps taken during the offense to reduce collateral or additional harm.
+- victim_assistance: assistance to victims during the offense.
+- target_characteristics: what the charged offense directly targeted.
+- damage_extent: the amount of physical destruction, loss, or material damage.
+- victim_harm: physical, psychological, economic, dignitary, or other harm suffered by victims.
+- cultural_or_symbolic_significance: the religious, cultural, historical, symbolic, or communal importance of the target or harm.
+- protected_status: a formal protected status of persons or objects.
+- scale_or_duration: the number of incidents or sites, geographic reach, duration, or repeated nature of the offense.
+- broader_community_impact: wider social, communal, or psychological impact beyond the immediate harm, including reactions to the offense and media coverage.
+
+RULES
+1. One factor is one neutral factual proposition, with one exception. For these subtypes, record all statements about the same act or attitude as ONE factor: admission_of_guilt, responsibility_acceptance, remorse, victim_empathy, compensation, cooperation, rehabilitation_or_reintegration_prospects. Put every detail the narrative states about it into factor_attributes_json, and list every supporting passage in evidence_quotes. Start a second factor of one of these subtypes only for a clearly different act or occasion, or for a party's contrary claim (see the status rules). Keep these subtypes separate from each other even when they appear together.
+2. Every factor needs evidence_quotes: a list of one or more passages copied exactly from the narrative, with the same words, punctuation, and capitalization. Each passage must be one continuous span. Never paraphrase inside a quote.
+3. factor_attributes_json contains only details the narrative states. Leave out anything not stated. Never include mitigation labels, weights, legal bases, or outcomes.
+4. An observation that fits no listed subtype goes in unmapped_facts. Facts about the offense itself or about the person's part in it that fit a subtype of conduct_during_offense or offense_gravity are factors, not unmapped_facts. Use other_background_detail only when no other subtype fits.
+5. education: only explicit schooling, training, or instruction. Knowledge, expertise, intelligence, or teaching others, on their own, belong in other_background_detail.
+6. good_character: only statements about moral character, not intelligence, expertise, or status.
+7. Keep motive separate from intent. Keep initial_opposition separate from later endorsement or participation.
+8. compensation: an offer is not a payment. Set compensation_completed to true only when the narrative says that payment or repair was made, and to false only when it says that it was not; otherwise leave it out. The fact_status of an offer is the status of the offer itself, not of the payment.
+9. rehabilitation_or_reintegration_prospects: only for an explicit prognosis by a party, expert, or court. Never infer one from other conduct.
+10. Numbers: record an exact count only when the narrative gives one. For "at least N", record N and set minimum to true. For "most", do not invent a count.
+
+ATTRIBUTE VOCABULARY FOR RULE INPUTS
+Use these exact keys when the narrative supports them. Where values are listed, use one of them exactly. For other descriptive details, choose short snake_case keys.
+Formatting conventions for every attribute:
+- Values marked "true/false" must be the JSON booleans true or false, never text such as "true" or "yes". Leave the key out when the narrative does not say.
+- Every word-valued attribute is lowercase snake_case, including names of parties and roles (write defense, prosecution, organization_o, country_c; never Defense or Country C).
+- Integers are plain numbers (5, not "5" or "five").
+- Dates are YYYY-MM-DD; months are YYYY-MM.
+- For an attributed claim (fact_status alleged), record who made it as source: defense | prosecution | legal_representative_of_victims | witness | expert | court | other.
+- For an attributed claim, also record supporting_evidence (true/false) when the narrative says so: false when the narrative says the party offered no evidence or support for the claim, true when it says the claim was supported. Leave it out when the narrative does not say.
+- When the narrative says that no information is available on a point, record one factor with fact_status unknown and details_available set to false.
+- damage_extent: sites_attacked (integer); sites_destroyed (integer, exact count only); most_completely_destroyed (true/false); all_destroyed_or_significantly_damaged (true/false)
+- participation_degree: sites_personally_destroyed (integer); minimum (true when the count is a lower bound)
+- admission_of_guilt: admission_scope (complete | partial | conduct_only | unclear); full_admission (true/false); timing (early | before_trial | during_trial | late | unknown); before_confirmation_of_charges (true/false); voluntary (true/false, only when the narrative says so); responsibility_accepted (true/false); detailed_account (true/false); proceedings_shortened (true/false); witness_burden_reduced (true/false); victim_harm_acknowledged (true/false); admission_retracted (true/false); admission_validity_challenged (true/false)
+- responsibility_acceptance: detailed_account (true/false); denied_responsibility_for_convicted_acts (true/false; true only when the narrative says the person denied responsibility for the acts of conviction)
+- cooperation: stage (investigation | pre_trial | trial | post_conviction); character (routine | notable); extent (limited | substantial); substantive_help (true/false, when cooperation helped investigators corroborate, clarify, or supplement information); volunteered_information (true/false); voluntary (true/false, only when the narrative says so); spontaneous (true/false); responded_honestly (true/false); discussed_own_actions_without_reluctance (true/false); testimony (none | limited | extensive); interview_days (integer); adverse_circumstances (list of: family_security_risk | personal_security_risk | health | other); cooperative_throughout (true/false); prosecution_disclosure_failures (true/false); proceedings_stayed_for_disclosure (true/false); action (voluntary_surrender, only for a voluntary surrender); warrant_unsealed_date (date, with voluntary_surrender); surrender_month (month, with voluntary_surrender)
+- compensation: offered (true/false); compensation_completed (true/false; see rule 8); object (short snake_case description of what the offer concerned)
+- victim_assistance: relative_to_duties (ordinary | beyond_ordinary)
+- damage_limitation: action ("advised_against_" followed by the means named in the narrative, in plural snake_case, e.g. a narrative naming explosives gives advised_against_explosives); target_of_limitation (adjacent_graves | adjacent_structures | adjacent_graves_and_structures | nearby_persons | other); exceptions (integer number of stated exceptions to the advice). Record the general advice and its exceptions in one factor.
+- criminal_history: prior_convictions (true/false; false when the narrative says the person had no previous convictions)
+- family_circumstances: exceptional (true/false, only when the narrative itself describes the family situation as exceptional or as ordinary)
+- organizational_role: claim (acted_within_organized_group, when a party argues that the person acted as part of an organized group; leave out otherwise)
+- remorse: expression (regret | regret_and_empathy | apology | other); victim_focused_explanation (true/false; true when the person explains the regret by reference to the harm caused to victims or others); remorse_credibility_challenged (true/false; true when the narrative reports a challenge to the sincerity of the remorse); denied_responsibility_for_convicted_acts (true/false, as above)
+- victim_empathy: expression (empathy | sympathy | compassion | other; leave out when the narrative states only an acknowledgment of harm); harm_acknowledged (true/false; true when the narrative says the person acknowledged the harm suffered by victims); claim (contested_victim_empathy, only for a party's claim that the person did not show empathy toward victims)
+- initial_opposition: reason (short snake_case description of the stated reason); later_endorsement (true/false)
+- motive: stated_motive (short snake_case description); discriminatory (true/false, only when the narrative says so)
+- detention_conduct: character (the narrative's own descriptive word, lowercase); exceptional (true/false: true only when the narrative itself describes the conduct as exceptional or exemplary, false only when it describes the conduct as ordinary or merely what is expected; leave it out otherwise)
+- rehabilitation_or_reintegration_prospects: assessment_source (defense | prosecution | expert | court | other); prognosis (likely_successful_reintegration | unlikely_successful_reintegration | uncertain); basis (list of the grounds the narrative gives for the prognosis, each written as a taxonomy subtype name, e.g. a prognosis said to rest on schooling gives ["education"])
+- target_characteristics: target_type (property | persons | institutions | other); charged_offense_type (crime_against_property | crime_against_persons | other)
+- protected_status: designation (short snake_case description using the narrative's own words; never a name the narrative does not give)
+<<EXAMPLE>>
+<<PART_NOTE>>
+anonymous_case_id: <<ANONYMOUS_CASE_ID>>
+
+NARRATIVE:
+<<NARRATIVE>>
+
+FINAL CHECK
+The top-level keys are exactly anonymous_case_id, factors, and unmapped_facts. Every quote is copied exactly from the narrative. Booleans are true or false, word values are lowercase snake_case. The output is raw JSON only.

@@ -1,0 +1,15 @@
+"model","condition","share_cells_all_3_replicates_agree"
+"Gemini 4 Argon","direct",0.862745098039216
+"GPT-5.4 (medium)","direct",0.803921568627451
+"GPT-5.4 (none)","direct",0.725490196078431
+"GPT-6.2 Astra","direct",0.725490196078431
+"GPT-6.2 Sol","direct",0.823529411764706
+"Gemini 3.6 Flash","hybrid",0.96078431372549
+"Gemini 3.8 Flash","hybrid",0.980392156862745
+"Gemini 4 Argon","hybrid",1
+"Gemini 4 Hydrogen","hybrid",1
+"Gemini 4 Neon","hybrid",1
+"GPT-5.4 (medium)","hybrid",0.96078431372549
+"GPT-5.4 (none)","hybrid",0.92156862745098
+"GPT-6.2 Astra","hybrid",1
+"GPT-6.2 Sol","hybrid",0.980392156862745
