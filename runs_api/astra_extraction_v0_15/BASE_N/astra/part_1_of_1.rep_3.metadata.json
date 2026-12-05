@@ -1,0 +1,54 @@
+{
+  "runner": "run_api_extraction.py v1.1",
+  "model_name": "astra",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-astra",
+  "url": "https://api.openai.com/v1/chat/completions",
+  "settings": {
+    "model": "gpt-6.2-astra",
+    "max_completion_tokens": 25000,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "medium"
+  },
+  "variant_id": "BASE_N",
+  "anonymous_case_id": "10001",
+  "part": 1,
+  "n_parts": 1,
+  "replicate": 3,
+  "formatted_run": "formatted_prompts/extraction_v0_15_base",
+  "messages_file": "formatted_prompts/extraction_v0_15_base/BASE_N/gpt-api/part_1_of_1.json",
+  "prompt_template_file": "extraction_kit_v0_9/prompts/extraction_prompt_v0_15.txt",
+  "prompt_template_sha256": "a5e71a2a661661b0e4e2577fda08ebd0b05338c026f682fdc6a70e9483488fa5",
+  "prompt_text_sha256": "519211544ecfdd87efd0df559ff8d46a4d44259ea52c8c470a44a670455c9685",
+  "narrative_part_sha256": "bcf4091d438d6279b6f0ea5a597f964c3ef687cd927a0163cfb515035256a590",
+  "started": "2026-11-24T04:21:06+00:00",
+  "finished": "2026-11-24T04:22:52+00:00",
+  "elapsed_s": 106.42,
+  "http_status": 200,
+  "attempts": 1,
+  "error": null,
+  "finish_reason": "stop",
+  "truncated": false,
+  "reported_model": "gpt-6.2-astra",
+  "usage": {
+    "prompt_tokens": 4616,
+    "completion_tokens": 9276,
+    "total_tokens": 13892,
+    "prompt_tokens_details": {
+      "cached_tokens": 4613,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "system_fingerprint": null,
+  "output_file": "runs_api/astra_extraction_v0_15/BASE_N/astra/part_1_of_1.rep_3.txt",
+  "output_sha256": "362261ede298c09176744d36d8f26332f5d249d32d743662ba3112e274c3252d"
+}

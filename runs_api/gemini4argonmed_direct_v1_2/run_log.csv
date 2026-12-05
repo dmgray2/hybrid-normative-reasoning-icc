@@ -1,0 +1,10 @@
+time,variant_id,model,part,replicate,status,http_status,finish_reason,truncated,elapsed_s,output_file
+2026-11-30T00:48:16+00:00,BASE_C,gemini,1,1,ok,200,STOP,False,90.51,runs_api/gemini4argonmed_direct_v1_2/BASE_C/gemini/part_1_of_1.rep_1.txt
+2026-11-30T00:49:51+00:00,BASE_C,gemini,1,2,ok,200,STOP,False,93.65,runs_api/gemini4argonmed_direct_v1_2/BASE_C/gemini/part_1_of_1.rep_2.txt
+2026-11-30T00:51:10+00:00,BASE_C,gemini,1,3,ok,200,STOP,False,78.53,runs_api/gemini4argonmed_direct_v1_2/BASE_C/gemini/part_1_of_1.rep_3.txt
+2026-11-30T00:52:38+00:00,BASE_N,gemini,1,1,ok,200,STOP,False,86.83,runs_api/gemini4argonmed_direct_v1_2/BASE_N/gemini/part_1_of_1.rep_1.txt
+2026-11-30T00:54:52+00:00,BASE_N,gemini,1,2,ok,200,STOP,False,132.24,runs_api/gemini4argonmed_direct_v1_2/BASE_N/gemini/part_1_of_1.rep_2.txt
+2026-11-30T00:56:15+00:00,BASE_N,gemini,1,3,ok,200,STOP,False,82.61,runs_api/gemini4argonmed_direct_v1_2/BASE_N/gemini/part_1_of_1.rep_3.txt
+2026-11-30T00:57:29+00:00,BASE_D,gemini,1,1,ok,200,STOP,False,72.47,runs_api/gemini4argonmed_direct_v1_2/BASE_D/gemini/part_1_of_1.rep_1.txt
+2026-11-30T00:59:09+00:00,BASE_D,gemini,1,2,ok,200,STOP,False,99.07,runs_api/gemini4argonmed_direct_v1_2/BASE_D/gemini/part_1_of_1.rep_2.txt
+2026-11-30T01:01:05+00:00,BASE_D,gemini,1,3,ok,200,STOP,False,115.71,runs_api/gemini4argonmed_direct_v1_2/BASE_D/gemini/part_1_of_1.rep_3.txt

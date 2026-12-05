@@ -1,0 +1,15 @@
+{
+  "validator": "validate_extractions.py v1.1",
+  "schema": "extraction_kit_v0_9/schemas/extraction_schema_v0_9.json",
+  "errors": {
+    "BASE_C/sol/part_1_of_1.rep_1.txt": [],
+    "BASE_C/sol/part_1_of_1.rep_2.txt": [],
+    "BASE_C/sol/part_1_of_1.rep_3.txt": [],
+    "BASE_D/sol/part_1_of_1.rep_1.txt": [],
+    "BASE_D/sol/part_1_of_1.rep_2.txt": [],
+    "BASE_D/sol/part_1_of_1.rep_3.txt": [],
+    "BASE_N/sol/part_1_of_1.rep_1.txt": [],
+    "BASE_N/sol/part_1_of_1.rep_2.txt": [],
+    "BASE_N/sol/part_1_of_1.rep_3.txt": []
+  }
+}

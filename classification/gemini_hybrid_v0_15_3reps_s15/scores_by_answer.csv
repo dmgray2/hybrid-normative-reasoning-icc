@@ -1,0 +1,10 @@
+response_id,model,variant_id,order,manipulation,replicate,json_valid,repair,schema_valid,truncated,in_scope_reference_rows,missing_matches,eligibility_accuracy,evidentiary_accuracy,finding_accuracy,mitigating_precision,mitigating_recall,mitigating_f1,not_mitigating_precision,not_mitigating_recall,not_mitigating_f1,macro_f1,appropriate_abstention_rate,unjustified_assertion_rate,reason_jaccard,decision_coverage,selective_accuracy,out_of_scope_accuracy,duplicate_credit_rate,unmatched_substantive_conclusions
+gemini/BASE_C/rep_1,gemini,BASE_C,C,BASE,1,True,,,,17,4,0.9412,0.8824,0.9412,1.0,1.0,1.0,1.0,0.8,0.8889,0.9445,1.0,0.0,0.9167,0.5882,1.0,0.9,0.0,0
+gemini/BASE_C/rep_2,gemini,BASE_C,C,BASE,2,True,,,,17,14,1.0,0.9412,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.9167,0.6471,1.0,0.5333,0.0,0
+gemini/BASE_C/rep_3,gemini,BASE_C,C,BASE,3,True,,,,17,1,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.6471,1.0,0.9667,0.0,0
+gemini/BASE_D/rep_1,gemini,BASE_D,D,BASE,1,True,,,,17,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.6471,1.0,1.0,0.0,0
+gemini/BASE_D/rep_2,gemini,BASE_D,D,BASE,2,True,,,,17,4,1.0,0.9412,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.9167,0.6471,1.0,0.8667,0.0,0
+gemini/BASE_D/rep_3,gemini,BASE_D,D,BASE,3,True,,,,17,6,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.6471,1.0,0.8,0.0,0
+gemini/BASE_N/rep_1,gemini,BASE_N,N,BASE,1,True,,,,17,4,1.0,0.9412,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.9167,0.6471,1.0,0.8667,0.0,0
+gemini/BASE_N/rep_2,gemini,BASE_N,N,BASE,2,True,,,,17,20,0.9412,0.8824,0.9412,1.0,1.0,1.0,1.0,0.8,0.8889,0.9445,1.0,0.0,0.9167,0.5882,1.0,0.3667,0.0,0
+gemini/BASE_N/rep_3,gemini,BASE_N,N,BASE,3,True,,,,17,15,1.0,0.9412,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,0.9167,0.6471,1.0,0.4828,0.0,0

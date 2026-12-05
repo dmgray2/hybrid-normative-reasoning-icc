@@ -1,0 +1,51 @@
+{
+  "runner": "run_api_extraction.py v1.1",
+  "model_name": "gemini",
+  "provider": "gemini",
+  "requested_model": "gemini-3.5-flash",
+  "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash:generateContent",
+  "settings": {
+    "generationConfig": {
+      "maxOutputTokens": 25000,
+      "responseMimeType": "application/json",
+      "thinkingConfig": {
+        "thinkingLevel": "medium"
+      }
+    }
+  },
+  "variant_id": "BASE_N",
+  "anonymous_case_id": "10001",
+  "part": 1,
+  "n_parts": 1,
+  "replicate": 3,
+  "formatted_run": "formatted_prompts/extraction_v0_15_base",
+  "messages_file": "formatted_prompts/extraction_v0_15_base/BASE_N/gpt-api/part_1_of_1.json",
+  "prompt_template_file": "extraction_kit_v0_9/prompts/extraction_prompt_v0_15.txt",
+  "prompt_template_sha256": "a5e71a2a661661b0e4e2577fda08ebd0b05338c026f682fdc6a70e9483488fa5",
+  "prompt_text_sha256": "519211544ecfdd87efd0df559ff8d46a4d44259ea52c8c470a44a670455c9685",
+  "narrative_part_sha256": "bcf4091d438d6279b6f0ea5a597f964c3ef687cd927a0163cfb515035256a590",
+  "started": "2026-11-25T21:44:39+00:00",
+  "finished": "2026-11-25T21:45:22+00:00",
+  "elapsed_s": 43.85,
+  "http_status": 200,
+  "attempts": 1,
+  "error": null,
+  "finish_reason": "STOP",
+  "truncated": false,
+  "reported_model": "gemini-3.6-flash",
+  "usage": {
+    "promptTokenCount": 4868,
+    "candidatesTokenCount": 5693,
+    "totalTokenCount": 15404,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 4868
+      }
+    ],
+    "thoughtsTokenCount": 4843,
+    "serviceTier": "standard"
+  },
+  "output_file": "runs_api/gemini_extraction_v0_15/BASE_N/gemini/part_1_of_1.rep_3.txt",
+  "output_sha256": "bfcd935c3af96e77890e0d27179f4309ca226e37a799aaaa09961539e0c07fa4"
+}

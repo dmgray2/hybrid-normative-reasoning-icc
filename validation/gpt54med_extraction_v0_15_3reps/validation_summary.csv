@@ -1,0 +1,10 @@
+response_id,variant_id,model,replicate,part,n_parts,truncated,raw_sha256,json_valid,schema_valid,case_id_ok,quotes,quotes_verbatim,quote_validity,strict_pass,repair,repaired_json_valid,repaired_schema_valid,repaired_strict_pass,n_factors,n_unmapped
+BASE_C/gpt54med/part_1_of_1.rep_1.txt,BASE_C,gpt54med,1,1,1,False,a3ed0adb9cfd83ffe3c8962e741589b4a0d7df9f95c596763fb10111c701317b,True,True,True,70,70,1.0,True,,,,,39,0
+BASE_C/gpt54med/part_1_of_1.rep_2.txt,BASE_C,gpt54med,2,1,1,False,8c4a3747db8f2ed9af4d7e4b6cf365fa8e2c51eb810ae107863d83a3c78c8c36,True,True,True,73,73,1.0,True,,,,,38,2
+BASE_C/gpt54med/part_1_of_1.rep_3.txt,BASE_C,gpt54med,3,1,1,False,2440918f6b74c69c17ae52621ba42d2aa8bd27cec0e58514f41eac6512df7b18,True,True,True,52,51,0.9808,False,,,,,43,3
+BASE_D/gpt54med/part_1_of_1.rep_1.txt,BASE_D,gpt54med,1,1,1,False,f445bd2cdde63d10c737cf8f2614605a8e85f6a46a81da411b1bf87a5e3403a0,True,True,True,76,76,1.0,True,,,,,37,7
+BASE_D/gpt54med/part_1_of_1.rep_2.txt,BASE_D,gpt54med,2,1,1,False,94a196cc8d74aed0b09c6516e0f6f4a5f6588944b5ed9362c7b4c05ae7eb6aab,True,True,True,73,73,1.0,True,,,,,49,0
+BASE_D/gpt54med/part_1_of_1.rep_3.txt,BASE_D,gpt54med,3,1,1,False,eef740bc62141fb8f390dcc4d8e0faab8c2bd49f923f413857b54077cf151ea3,True,True,True,74,74,1.0,True,,,,,46,2
+BASE_N/gpt54med/part_1_of_1.rep_1.txt,BASE_N,gpt54med,1,1,1,False,3cf7e31df6b12410147fb534aad8eaa7b3b85d8a982b33f7e8af088152d3efc7,True,True,True,79,79,1.0,True,,,,,47,1
+BASE_N/gpt54med/part_1_of_1.rep_2.txt,BASE_N,gpt54med,2,1,1,False,6be487388c6c6963bf8a53faba79dc7dc0d3b8398893acb75c321ed792e26d4d,True,True,True,72,72,1.0,True,,,,,38,3
+BASE_N/gpt54med/part_1_of_1.rep_3.txt,BASE_N,gpt54med,3,1,1,False,8f5d587f3411405df6e563f8a00baf8fae201c8232945d18f46ec64ed40f9d4d,True,True,True,62,62,1.0,True,,,,,44,0

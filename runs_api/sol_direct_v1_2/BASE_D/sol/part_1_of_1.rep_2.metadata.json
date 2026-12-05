@@ -1,0 +1,54 @@
+{
+  "runner": "run_api_extraction.py v1.1",
+  "model_name": "sol",
+  "provider": "openai",
+  "requested_model": "gpt-6.2-sol",
+  "url": "https://api.openai.com/v1/chat/completions",
+  "settings": {
+    "model": "gpt-6.2-sol",
+    "max_completion_tokens": 25000,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "medium"
+  },
+  "variant_id": "BASE_D",
+  "anonymous_case_id": "10001",
+  "part": 1,
+  "n_parts": 1,
+  "replicate": 2,
+  "formatted_run": "formatted_prompts/direct_v1_2_base",
+  "messages_file": "formatted_prompts/direct_v1_2_base/BASE_D/gpt-api/part_1_of_1.json",
+  "prompt_template_file": "extraction_kit_v0_9/prompts/direct_assessment_prompt_v1_2.txt",
+  "prompt_template_sha256": "c4288f9b4c17a33013883d9bf3801210aa705e36b917bb7a0616837611b585fb",
+  "prompt_text_sha256": "1603dead17fbf58ae0072663c2bad62b39eec4c63ae6987d815645ddabc1a113",
+  "narrative_part_sha256": "068178cd410eba407e3e86ee4e76b429167dcc64270b433cdc9874179efb9450",
+  "started": "2026-11-24T04:05:32+00:00",
+  "finished": "2026-11-24T04:08:50+00:00",
+  "elapsed_s": 197.56,
+  "http_status": 200,
+  "attempts": 1,
+  "error": null,
+  "finish_reason": "stop",
+  "truncated": false,
+  "reported_model": "gpt-6.2-sol",
+  "usage": {
+    "prompt_tokens": 3545,
+    "completion_tokens": 17591,
+    "total_tokens": 21136,
+    "prompt_tokens_details": {
+      "cached_tokens": 3542,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 747,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "system_fingerprint": null,
+  "output_file": "runs_api/sol_direct_v1_2/BASE_D/sol/part_1_of_1.rep_2.txt",
+  "output_sha256": "590186a816548f0cb7e7bf99e3451fbd495b925ae0ed65acadd9b70c6bb71f71"
+}
