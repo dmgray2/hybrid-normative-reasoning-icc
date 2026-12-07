@@ -1,6 +1,6 @@
 # annotations/
 
-| File in `draft/` | Contents |
+| File | Contents |
 |---|---|
 | `al_mahdi_master_gold_v0_5_21.xlsx` | **The gold standard.** 48 facts from the Al Mahdi narrative, each with its factor family and subtype, attributes, fact status, and quotation(s) from the narrative. 17 facts have reference values for the legal classification (`ref_*` columns): legal eligibility, evidentiary status, mitigation finding (6 mitigating, 5 not mitigating, 6 undetermined), basis for a not-mitigating finding, and reasons for no finding. The other 31 bear on gravity, culpability or context. The `gold_legal_status` column holds the older single labels (8 mitigating, 9 not mitigating, 1 potentially mitigating), kept for comparison only. The workbook's change-log sheet records every edit. |
 | `factors_v2.csv` | The rule notebook's development fixture: 48 hand-coded facts from seven ICC sentencing judgments (Al Mahdi, Al Hassan, Ntaganda, Katanga, Ongwen, Bemba, Lubanga), used only to test the rules. It is not part of the gold. |
