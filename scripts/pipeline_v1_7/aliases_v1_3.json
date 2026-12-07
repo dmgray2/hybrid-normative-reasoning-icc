@@ -1,6 +1,0 @@
-{
-  "_comment": "Exact-match value substitutions applied before validation and the rules, only when run_hybrid_rules.py is given --aliases. Format: 'subtype.attribute': {'value the model wrote': 'listed value'}. Declared 2026-11-20 after seeing one GPT-5.4 answer (BASE_D); extend it only BEFORE a clean run, apply it to every model, and report results with and without it. Each use is logged in normalizations.csv.",
-  "admission_of_guilt.timing": {
-    "pre_trial": "before_trial"
-  }
-}
