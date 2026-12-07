@@ -1,0 +1,10 @@
+response_id,variant_id,model,replicate,part,n_parts,truncated,raw_sha256,json_valid,schema_valid,case_id_ok,quotes,quotes_verbatim,quote_validity,strict_pass,repair,repaired_json_valid,repaired_schema_valid,repaired_strict_pass,n_factors,n_unmapped
+BASE_C/gemini/part_1_of_1.rep_1.txt,BASE_C,gemini,1,1,1,False,07b251251e1b833f8d5ab95193f9d38227c9ac0fa713427b253ce1e03d4bedbe,True,True,True,49,49,1.0,True,,,,,43,1
+BASE_C/gemini/part_1_of_1.rep_2.txt,BASE_C,gemini,2,1,1,False,d5ba8f505920221041282b84eaca856e2bcb0ae0ba958fb1b403fa8e63f63433,True,True,True,51,51,1.0,True,,,,,44,1
+BASE_C/gemini/part_1_of_1.rep_3.txt,BASE_C,gemini,3,1,1,False,9c43aa39309dc6dc84ee05b3b9947717b4cc06fe70f878c67b4e52d3ed05f139,True,True,True,79,79,1.0,True,,,,,42,2
+BASE_D/gemini/part_1_of_1.rep_1.txt,BASE_D,gemini,1,1,1,False,3937761c3e83818add3b25318282a68b88481bcb412f1f5d5ed0b037a8047d3c,True,True,True,75,75,1.0,True,,,,,62,2
+BASE_D/gemini/part_1_of_1.rep_2.txt,BASE_D,gemini,2,1,1,False,48e15c89add58d4e09bea607b4ac8c8a75771b49f1dc88fe5e4abbfa99f250ff,True,True,True,75,75,1.0,True,,,,,61,3
+BASE_D/gemini/part_1_of_1.rep_3.txt,BASE_D,gemini,3,1,1,False,5c9a44dd9b5576f376946b4dfe758e92a211d39e26892b8db0c097f9de24a6b7,True,True,True,76,76,1.0,True,,,,,58,2
+BASE_N/gemini/part_1_of_1.rep_1.txt,BASE_N,gemini,1,1,1,False,7d463a21792daafe3076e06339422c89568d3661072062ede45454c1ea896e16,True,True,True,76,76,1.0,True,,,,,50,2
+BASE_N/gemini/part_1_of_1.rep_2.txt,BASE_N,gemini,2,1,1,False,7a75fa1b9feed01fde183d3b9891f63619ce740957170562615081290fd8c365,True,True,True,77,77,1.0,True,,,,,51,2
+BASE_N/gemini/part_1_of_1.rep_3.txt,BASE_N,gemini,3,1,1,False,e6e1c74616599cb5544787d0ee026c5efa59c798ba8173712a326b5860051ec0,True,True,True,56,56,1.0,True,,,,,52,2

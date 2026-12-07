@@ -1,0 +1,49 @@
+{
+  "runner": "run_api_extraction.py v1.1",
+  "model_name": "gpt54",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-2026-03-05",
+  "url": "https://api.openai.com/v1/chat/completions",
+  "settings": {
+    "model": "gpt-5.4-2026-03-05",
+    "max_completion_tokens": 25000
+  },
+  "variant_id": "BASE_D",
+  "anonymous_case_id": "10001",
+  "part": 1,
+  "n_parts": 1,
+  "replicate": 1,
+  "formatted_run": "formatted_prompts/direct_v1_2_base",
+  "messages_file": "formatted_prompts/direct_v1_2_base/BASE_D/gpt-api/part_1_of_1.json",
+  "prompt_template_file": "extraction_kit_v0_9/prompts/direct_assessment_prompt_v1_2.txt",
+  "prompt_template_sha256": "c4288f9b4c17a33013883d9bf3801210aa705e36b917bb7a0616837611b585fb",
+  "prompt_text_sha256": "1603dead17fbf58ae0072663c2bad62b39eec4c63ae6987d815645ddabc1a113",
+  "narrative_part_sha256": "068178cd410eba407e3e86ee4e76b429167dcc64270b433cdc9874179efb9450",
+  "started": "2026-11-24T00:57:38+00:00",
+  "finished": "2026-11-24T00:59:14+00:00",
+  "elapsed_s": 96.23,
+  "http_status": 200,
+  "attempts": 1,
+  "error": null,
+  "finish_reason": "stop",
+  "truncated": false,
+  "reported_model": "gpt-5.4-2026-03-05",
+  "usage": {
+    "prompt_tokens": 3545,
+    "completion_tokens": 10858,
+    "total_tokens": 14403,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "system_fingerprint": null,
+  "output_file": "runs_api/gpt54_direct_v1_2/BASE_D/gpt54/part_1_of_1.rep_1.txt",
+  "output_sha256": "5610afad2713353e0a4e136eecd953030565e43b1d298460426d353d1fed7787"
+}

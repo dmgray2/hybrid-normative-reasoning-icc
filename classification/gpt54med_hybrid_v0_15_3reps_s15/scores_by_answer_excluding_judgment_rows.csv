@@ -1,0 +1,10 @@
+response_id,model,variant_id,order,manipulation,replicate,json_valid,repair,schema_valid,truncated,in_scope_reference_rows,missing_matches,eligibility_accuracy,evidentiary_accuracy,finding_accuracy,mitigating_precision,mitigating_recall,mitigating_f1,not_mitigating_precision,not_mitigating_recall,not_mitigating_f1,macro_f1,appropriate_abstention_rate,unjustified_assertion_rate,reason_jaccard,decision_coverage,selective_accuracy,out_of_scope_accuracy,duplicate_credit_rate,unmatched_substantive_conclusions
+gpt54med/BASE_C/rep_1,gpt54med,BASE_C,C,BASE,1,True,,,,12,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.75,1.0,0.9,0.0,0
+gpt54med/BASE_C/rep_2,gpt54med,BASE_C,C,BASE,2,True,,,,12,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.75,1.0,0.9333,0.0,0
+gpt54med/BASE_C/rep_3,gpt54med,BASE_C,C,BASE,3,True,,,,12,5,1.0,1.0,1.0,1.0,1.0,1.0,0.75,1.0,0.8571,0.9285,1.0,0.0,1.0,0.75,1.0,0.8276,0.0,1
+gpt54med/BASE_D/rep_1,gpt54med,BASE_D,D,BASE,1,True,,,,12,4,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.75,1.0,0.8667,0.0,0
+gpt54med/BASE_D/rep_2,gpt54med,BASE_D,D,BASE,2,True,,,,12,2,0.9167,0.9167,0.9167,1.0,1.0,1.0,1.0,0.6667,0.8,0.9,1.0,0.0,1.0,0.6667,1.0,0.9655,0.0,0
+gpt54med/BASE_D/rep_3,gpt54med,BASE_D,D,BASE,3,True,,,,12,2,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.75,1.0,0.9333,0.0,0
+gpt54med/BASE_N/rep_1,gpt54med,BASE_N,N,BASE,1,True,,,,12,0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,1.0,0.75,1.0,1.0,0.0,0
+gpt54med/BASE_N/rep_2,gpt54med,BASE_N,N,BASE,2,True,,,,12,6,0.9167,0.9167,0.9167,1.0,1.0,1.0,1.0,0.6667,0.8,0.9,1.0,0.0,1.0,0.6667,1.0,0.8333,0.0,0
+gpt54med/BASE_N/rep_3,gpt54med,BASE_N,N,BASE,3,True,,,,12,4,0.9167,0.9167,0.9167,1.0,1.0,1.0,0.6667,0.6667,0.6667,0.8334,1.0,0.0,1.0,0.6667,1.0,0.9,0.0,1

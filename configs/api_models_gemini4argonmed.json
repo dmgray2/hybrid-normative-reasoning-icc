@@ -1,0 +1,13 @@
+{
+  "gemini": {
+    "provider": "gemini",
+    "model": "gemini-4-argon",
+    "max_output_tokens": 25000,
+    "temperature": null,
+    "seed": null,
+    "json_mode": true,
+    "thinking_config": {"thinkingLevel": "medium"},
+    "endpoint": null,
+    "extra_body": {}
+  }
+}
