@@ -1,0 +1,638 @@
+{
+  "anonymous_case_id": "10001",
+  "factors": [
+    {
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "age",
+      "fact_text": "Person P was between 30 and 40 years old.",
+      "factor_attributes_json": {"age_range_years": [30, 40]},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P was a man between 30 and 40 years old"]
+    },
+    {
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "Person P was a man.",
+      "factor_attributes_json": {"gender": "man"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P was a man"]
+    },
+    {
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "education",
+      "fact_text": "Person P received instruction in the sacred texts of Religion R from childhood.",
+      "factor_attributes_json": {"subject": "sacred_texts_of_religion_r", "start": "childhood"},
+      "fact_status": "established",
+      "evidence_quotes": ["who had received instruction in the sacred texts of Religion R since childhood."]
+    },
+    {
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "Person P had extensive knowledge of the sacred texts of Religion R.",
+      "factor_attributes_json": {"knowledge": "extensive", "subject": "sacred_texts_of_religion_r"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P had extensive knowledge of the sacred texts of Religion R"]
+    },
+    {
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "Person P gave lectures as an expert on Religion R.",
+      "factor_attributes_json": {"activity": "lecturing", "capacity": "expert_on_religion_r"},
+      "fact_status": "established",
+      "evidence_quotes": ["gave lectures as an expert on Religion R."]
+    },
+    {
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "Two longtime acquaintances described Person P as intelligent and knowledgeable.",
+      "factor_attributes_json": {"source": "witness", "source_count": 2, "description": ["intelligent", "knowledgeable"]},
+      "fact_status": "alleged",
+      "evidence_quotes": ["Two people who had known Person P for many years described Person P as intelligent and knowledgeable."]
+    },
+    {
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "community_assistance",
+      "fact_text": "Two longtime acquaintances reported that Person P assisted poor communities in his region, including communities other than his own.",
+      "factor_attributes_json": {"source": "witness", "source_count": 2, "recipients": "poor_communities_in_his_region", "included_communities_other_than_his_own": true},
+      "fact_status": "alleged",
+      "evidence_quotes": ["Two people who had known Person P for many years reported that Person P had assisted poor communities in his region, including communities to which Person P did not belong."]
+    },
+    {
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "socioeconomic_circumstances",
+      "fact_text": "No specific information was available about Person P's economic circumstances.",
+      "factor_attributes_json": {"details_available": false},
+      "fact_status": "unknown",
+      "evidence_quotes": ["The available record provides no specific information about Person P's economic circumstances."]
+    },
+    {
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "criminal_history",
+      "fact_text": "Person P had no previous criminal convictions.",
+      "factor_attributes_json": {"prior_convictions": false},
+      "fact_status": "established",
+      "evidence_quotes": ["The record indicated that Person P had no previous criminal convictions."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Person P joined the armed group controlling a city in northern Country C.",
+      "factor_attributes_json": {"role": "armed_group_member", "area_of_control": "city_in_northern_country_c"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P joined an armed group that exercised control over a city in northern Country C."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Person P headed Organization O and held substantial responsibility for its work enforcing the group's religious regulations.",
+      "factor_attributes_json": {"role": "head_of_organization_o", "organization_function": "enforcing_religious_regulations", "responsibility": "substantial"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P became head of Organization O, an organization responsible for enforcing the group’s religious regulations, and was entrusted with substantial responsibility within Organization O."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Institutions of the group's administration, including a separate religious tribunal, consulted Person P as a religious expert.",
+      "factor_attributes_json": {"capacity": "expert_in_religion_r", "consulting_institution": "religious_tribunal_separate_from_organization_o"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P was regarded as an expert in Religion R and was consulted by institutions of the group's administration, including a religious tribunal separate from Organization O."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Person P was in direct contact with the group's senior leaders.",
+      "factor_attributes_json": {"contact": "direct", "counterparts": "senior_leaders"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P was in direct contact with the group's senior leaders."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Before the destruction, Person P monitored and took notes on practices at local cemeteries and mausoleums for approximately one month.",
+      "factor_attributes_json": {"activity": "monitoring_and_note_taking", "approximate_months": 1, "locations": ["local_cemeteries", "mausoleums"]},
+      "fact_status": "established",
+      "evidence_quotes": ["Before the destruction of the protected sites, Person P spent approximately one month monitoring practices at local cemeteries and mausoleums.", "During the month of monitoring, Person P took notes about local practices"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P met with religious leaders during the monitoring.",
+      "factor_attributes_json": {"activity": "meetings_with_religious_leaders"},
+      "fact_status": "established",
+      "evidence_quotes": ["During the month of monitoring, Person P took notes about local practices, met with religious leaders,"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P explained the group's rules on religious practices in radio broadcasts.",
+      "factor_attributes_json": {"medium": "radio_broadcasts", "subject": "permitted_and_prohibited_practices"},
+      "fact_status": "established",
+      "evidence_quotes": ["used radio broadcasts to explain which practices the group regarded as permitted or prohibited."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Person P was consulted about other group members' proposal to destroy the buildings.",
+      "factor_attributes_json": {"role": "consulted_on_proposal", "proposed_by": "other_group_members"},
+      "fact_status": "established",
+      "evidence_quotes": ["When other members of the group proposed destroying historic mausoleums and religious buildings associated with Religion R, Person P was consulted."]
+    },
+    {
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "Person P believed Religion R prohibited certain practices at the buildings and regarded that prohibition as widely accepted by its legal scholars.",
+      "factor_attributes_json": {"belief": "widely_accepted_religious_prohibition_on_certain_site_practices"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P regarded certain practices carried out at the historic mausoleums and religious buildings as prohibited under Religion R, a prohibition Person P considered widely accepted among the legal scholars of Religion R,"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "initial_opposition",
+      "fact_text": "Person P initially advised against destruction because he believed it would damage relations with local people.",
+      "factor_attributes_json": {"reason": "anticipated_damage_to_relations_with_local_population", "later_endorsement": true},
+      "fact_status": "established",
+      "evidence_quotes": ["initially recommended that the buildings not be destroyed because Person P believed the destruction of the buildings would damage relations with the local population.", "Person P nevertheless endorsed the decision to destroy the buildings after the decision was made"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Other group leaders made the decision to destroy the buildings after consulting Person P.",
+      "factor_attributes_json": {"decision_makers": "other_group_leaders"},
+      "fact_status": "established",
+      "evidence_quotes": ["After Person P was consulted, other leaders of the group decided that the buildings should be destroyed."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "intent_degree",
+      "fact_text": "Person P endorsed the decision once made and agreed without hesitation to carry it out.",
+      "factor_attributes_json": {"endorsement": "after_decision", "agreement": "without_hesitation"},
+      "fact_status": "established",
+      "evidence_quotes": ["After receiving the decision to destroy the buildings, Person P agreed without hesitation to carry out the operation", "Person P nevertheless endorsed the decision to destroy the buildings after the decision was made"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Person P assumed responsibility for organizing implementation of the decision.",
+      "factor_attributes_json": {"role": "organizer_of_implementation"},
+      "fact_status": "established",
+      "evidence_quotes": ["assumed responsibility for organizing the implementation of the operation."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P became fully involved in carrying out the decision.",
+      "factor_attributes_json": {"involvement": "full"},
+      "fact_status": "established",
+      "evidence_quotes": ["became fully involved in carrying out the decision."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "intent_degree",
+      "fact_text": "Person P knew the objective of the plan to attack the sites.",
+      "factor_attributes_json": {"knowledge": "objective_of_attack_plan"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P was aware of the objective of the plan to attack the sites"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "intent_degree",
+      "fact_text": "Person P knew he exercised joint control over the attack.",
+      "factor_attributes_json": {"knowledge": "joint_control_over_attack"},
+      "fact_status": "established",
+      "evidence_quotes": ["knew that Person P exercised joint control over the attack."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "motive",
+      "fact_text": "The group undertook the destruction to impose its interpretation of Religion R and suppress practices it considered prohibited.",
+      "factor_attributes_json": {"stated_motive": "impose_groups_religious_interpretation_and_suppress_prohibited_practices", "discriminatory": true},
+      "fact_status": "established",
+      "evidence_quotes": ["The destruction was undertaken with a discriminatory religious motive, reflecting the armed group’s effort to impose the armed group’s interpretation of Religion R and suppress practices associated with Religion R which the group regarded as prohibited."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P wrote a sermon about the destruction that was read at the start of the operation.",
+      "factor_attributes_json": {"activity": "wrote_sermon", "reading_time": "operation_start"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P wrote a sermon concerning the destruction of the mausoleums that was read when the operation began."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P publicly explained and defended the destruction while it was underway.",
+      "factor_attributes_json": {"activity": "public_explanation_and_defense_of_destruction"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P made public statements explaining and defending the destruction while the destruction was taking place."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "Another leader designated Person P to explain and justify the destruction to journalists.",
+      "factor_attributes_json": {"assigned_by": "another_group_leader", "role": "spokesperson_to_journalists"},
+      "fact_status": "established",
+      "evidence_quotes": ["Another leader of the group designated Person P to communicate with journalists to explain and justify the destruction."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "motive",
+      "fact_text": "Person P told journalists the operation sought to eradicate practices he considered misleading to the local religious community.",
+      "factor_attributes_json": {"stated_motive": "eradicate_practices_regarded_as_superstition_heresy_or_leading_to_idolatry", "stated_concern": "misleading_local_community_about_its_faith"},
+      "fact_status": "established",
+      "evidence_quotes": ["In statements to journalists while the destruction was taking place, Person P described the operation as an effort to eradicate practices within Religion R that Person P regarded as superstition, heresy, or things that could lead to idolatry.", "Person P argued that the practices Person P regarded as superstition, heresy, or things that could lead to idolatry could mislead members of the local religious community about the community members' own faith."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "During the destruction Person P publicly ridiculed an international cultural organization for recognizing the sites as protected heritage.",
+      "factor_attributes_json": {"activity": "public_ridicule_of_heritage_recognition"},
+      "fact_status": "established",
+      "evidence_quotes": ["While the destruction was taking place, Person P publicly ridiculed an international cultural organization for recognizing the sites as protected heritage."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P questioned whether the sites deserved recognition as cultural heritage.",
+      "factor_attributes_json": {"activity": "questioned_cultural_heritage_recognition"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P questioned whether the sites deserved to be considered cultural heritage."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "target_characteristics",
+      "fact_text": "The operation targeted property consisting of religious and historic sites rather than persons.",
+      "factor_attributes_json": {"target_type": "property", "charged_offense_type": "crime_against_property", "sites": "historic_mausoleums_and_religious_buildings"},
+      "fact_status": "established",
+      "evidence_quotes": ["historic mausoleums and religious buildings associated with Religion R", "The operation targeted ten protected religious and historic sites.", "The crime concerned property rather than persons."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "protected_status",
+      "fact_text": "All ten targeted sites were protected religious and historic sites.",
+      "factor_attributes_json": {"designation": "protected_religious_and_historic_sites", "count": 10},
+      "fact_status": "established",
+      "evidence_quotes": ["The operation targeted ten protected religious and historic sites."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "protected_status",
+      "fact_text": "Nine sites were listed on an international register of protected cultural heritage.",
+      "factor_attributes_json": {"designation": "international_register_of_protected_cultural_heritage", "listed_sites": 9},
+      "fact_status": "established",
+      "evidence_quotes": ["Nine of the ten sites were listed on an international register of protected cultural heritage."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "cultural_or_symbolic_significance",
+      "fact_text": "The buildings had substantial religious, historical, cultural, symbolic and emotional importance locally.",
+      "factor_attributes_json": {"importance": ["religious", "historical", "cultural", "symbolic", "emotional"], "community": "local_population"},
+      "fact_status": "established",
+      "evidence_quotes": ["The buildings had substantial religious, historical, cultural, symbolic, and emotional importance for the local population,"]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "cultural_or_symbolic_significance",
+      "fact_text": "The buildings also had significance elsewhere in Country C and internationally.",
+      "factor_attributes_json": {"reach": ["elsewhere_in_country_c", "international_community"]},
+      "fact_status": "established",
+      "evidence_quotes": ["the buildings had broader significance for people elsewhere in Country C and for the international community."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "cultural_or_symbolic_significance",
+      "fact_text": "One site dated from the sixteenth century.",
+      "factor_attributes_json": {"century": 16},
+      "fact_status": "established",
+      "evidence_quotes": ["One of the sites dated from the sixteenth century,"]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "cultural_or_symbolic_significance",
+      "fact_text": "Another site attracted pilgrims from inside and outside Country C.",
+      "factor_attributes_json": {"visitors": "pilgrims", "origins": ["inside_country_c", "outside_country_c"]},
+      "fact_status": "established",
+      "evidence_quotes": ["another drew pilgrims from inside and outside Country C."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "intent_degree",
+      "fact_text": "The operation was carefully planned.",
+      "factor_attributes_json": {"planning": "careful"},
+      "fact_status": "established",
+      "evidence_quotes": ["The operation was described as carefully planned"]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "scale_or_duration",
+      "fact_text": "The operation lasted approximately ten days.",
+      "factor_attributes_json": {"approximate_duration_days": 10},
+      "fact_status": "established",
+      "evidence_quotes": ["lasted approximately ten days."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "scale_or_duration",
+      "fact_text": "The operation targeted ten sites.",
+      "factor_attributes_json": {"site_count": 10},
+      "fact_status": "established",
+      "evidence_quotes": ["The operation targeted ten protected religious and historic sites."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "damage_extent",
+      "fact_text": "Most of the ten sites were completely destroyed.",
+      "factor_attributes_json": {"sites_attacked": 10, "most_completely_destroyed": true},
+      "fact_status": "established",
+      "evidence_quotes": ["Most of the ten sites were completely destroyed."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "damage_extent",
+      "fact_text": "Every attacked site was destroyed or significantly damaged.",
+      "factor_attributes_json": {"sites_attacked": 10, "all_destroyed_or_significantly_damaged": true},
+      "fact_status": "established",
+      "evidence_quotes": ["All ten sites were destroyed or significantly damaged."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P organized the logistics of the operation.",
+      "factor_attributes_json": {"activity": "organized_logistics"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P organized the logistics of the operation,"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P collected and distributed tools.",
+      "factor_attributes_json": {"activity": "collected_and_distributed_tools"},
+      "fact_status": "established",
+      "evidence_quotes": ["collected and distributed tools,"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P directed the participants.",
+      "factor_attributes_json": {"activity": "directed_participants"},
+      "fact_status": "established",
+      "evidence_quotes": ["directed participants,"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P determined the order of the attacks on the buildings.",
+      "factor_attributes_json": {"activity": "determined_attack_order"},
+      "fact_status": "established",
+      "evidence_quotes": ["determined the order in which the buildings would be attacked,"]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P supervised the destruction.",
+      "factor_attributes_json": {"activity": "supervised_destruction"},
+      "fact_status": "established",
+      "evidence_quotes": ["supervised the destruction."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P was present at every attack site to give participants instructions and support.",
+      "factor_attributes_json": {"presence": "every_attack_site", "activity": "instructions_and_support"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P was present at every attack site, where Person P gave instructions and support to the participants."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P personally participated in destroying at least five sites.",
+      "factor_attributes_json": {"sites_personally_destroyed": 5, "minimum": true},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P personally participated in destroying at least five of the sites."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Person P used Organization O's funds to purchase pickaxes used in the destruction.",
+      "factor_attributes_json": {"activity": "purchased_pickaxes", "funds_owner": "organization_o"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P bought pickaxes used in the destruction with funds belonging to Organization O."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "participation_degree",
+      "fact_text": "Armed group members guarded participants at the attack sites.",
+      "factor_attributes_json": {"actors": "armed_group_members", "activity": "guarded_participants"},
+      "fact_status": "established",
+      "evidence_quotes": ["Armed members of the group guarded the participants at the attack sites."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "damage_limitation",
+      "fact_text": "Person P advised against bulldozers to protect adjacent graves and structures, but recommended a bulldozer at one location.",
+      "factor_attributes_json": {"action": "advised_against_bulldozers", "target_of_limitation": "adjacent_graves_and_structures", "exceptions": 1},
+      "fact_status": "established",
+      "evidence_quotes": ["During the operation, Person P advised participants not to use bulldozers at most sites because Person P wanted to avoid damaging graves and structures adjacent to the targeted buildings.", "Even though Person P recommended using a bulldozer at one location, Person P advised participants not to use bulldozers at the other sites."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "damage_limitation",
+      "fact_text": "Person P instructed participants to avoid unnecessary damage to surrounding structures.",
+      "factor_attributes_json": {"target_of_limitation": "adjacent_structures", "instruction": "avoid_unnecessary_damage"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P instructed participants to avoid unnecessary damage to structures surrounding the targeted sites."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "broader_community_impact",
+      "fact_text": "Media reports and images circulated beyond the attack locations and heightened the impact.",
+      "factor_attributes_json": {"medium": "media_reports_and_images", "effect": "heightened_impact_beyond_attack_locations"},
+      "fact_status": "established",
+      "evidence_quotes": ["Media coverage carried reports and images of the destruction beyond the immediate locations of the attacks and heightened the impact of the attacks."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "broader_community_impact",
+      "fact_text": "The destruction affected people locally, elsewhere in Country C and internationally.",
+      "factor_attributes_json": {"affected": ["local_community", "people_elsewhere_in_country_c", "members_of_international_community"]},
+      "fact_status": "established",
+      "evidence_quotes": ["The destruction affected the local community, people elsewhere in Country C, and members of the international community."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "victim_harm",
+      "fact_text": "Victims suffered moral harm from the destruction.",
+      "factor_attributes_json": {"harm_type": "moral"},
+      "fact_status": "established",
+      "evidence_quotes": ["Victims suffered both moral and economic harm as a result of the destruction."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "victim_harm",
+      "fact_text": "Victims suffered economic harm from the destruction.",
+      "factor_attributes_json": {"harm_type": "economic"},
+      "fact_status": "established",
+      "evidence_quotes": ["Victims suffered both moral and economic harm as a result of the destruction."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "broader_community_impact",
+      "fact_text": "Local residents protested against the destruction.",
+      "factor_attributes_json": {"reaction": "protest", "community": "local_residents"},
+      "fact_status": "established",
+      "evidence_quotes": ["Local residents protested against the destruction,"]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "broader_community_impact",
+      "fact_text": "People elsewhere in Country C reacted with indignation.",
+      "factor_attributes_json": {"reaction": "indignation", "community": "people_elsewhere_in_country_c"},
+      "fact_status": "established",
+      "evidence_quotes": ["people elsewhere in Country C reacted with indignation."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "motive",
+      "fact_text": "A cultural expert characterized the destruction as a war activity aimed at breaking the soul of the local population.",
+      "factor_attributes_json": {"source": "expert", "stated_motive": "breaking_the_soul_of_the_local_population", "description": "war_activity"},
+      "fact_status": "alleged",
+      "evidence_quotes": ["A cultural expert testified that the destruction was a war activity aimed at breaking the soul of the local population."]
+    },
+    {
+      "factor_family": "other_contextual_information",
+      "factor_subtype": "other_background_detail",
+      "fact_text": "Person P was transferred into detention after his arrest.",
+      "factor_attributes_json": {"event": "transfer_into_detention_after_arrest"},
+      "fact_status": "established",
+      "evidence_quotes": ["Following his arrest, Person P was transferred into detention."]
+    },
+    {
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "family_circumstances",
+      "fact_text": "Person P had serious concerns about his family's security.",
+      "factor_attributes_json": {"concern": "family_security", "degree": "serious"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P had serious concerns about his family’s security"]
+    },
+    {
+      "factor_family": "personal_circumstances",
+      "factor_subtype": "family_circumstances",
+      "fact_text": "Person P was separated from his family after his transfer into detention.",
+      "factor_attributes_json": {"circumstance": "separation_from_family", "timing": "after_transfer_into_detention"},
+      "fact_status": "established",
+      "evidence_quotes": ["was separated from his family after his transfer into detention."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "detention_conduct",
+      "fact_text": "Person P's behavior in detention was described as irreproachable despite family separation and concerns about family security.",
+      "factor_attributes_json": {"character": "irreproachable", "circumstances": ["family_separation", "family_security_concerns"]},
+      "fact_status": "established",
+      "evidence_quotes": ["Despite Person P's serious concerns about his family’s security and his separation from his family after his transfer into detention, Person P's behavior in detention was described as irreproachable,"]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "detention_conduct",
+      "fact_text": "Person P expressed appreciation for his treatment in detention.",
+      "factor_attributes_json": {"expression": "appreciation_for_treatment"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P expressed appreciation for the way Person P had been treated while detained."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "responsibility_acceptance",
+      "fact_text": "Person P acknowledged responsibility and gave a detailed account in his first prosecution interviews.",
+      "factor_attributes_json": {"detailed_account": true, "timing": "first_interviews_with_prosecution", "account_description": ["credible", "reliable"]},
+      "fact_status": "established",
+      "evidence_quotes": ["During his first interviews with the Prosecution, Person P acknowledged responsibility for his actions and provided a detailed account of his conduct.", "his account of his conduct was described as credible and reliable."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "cooperation",
+      "fact_text": "Person P cooperated spontaneously and substantially with investigators from his earliest prosecution interviews despite risks to his family.",
+      "factor_attributes_json": {"stage": "investigation", "began": "earliest_prosecution_interviews", "extent": "substantial", "spontaneous": true, "responded_honestly": true, "discussed_own_actions_without_reluctance": true, "substantive_help": true, "help_provided": ["corroborated_existing_information", "clarified_existing_information", "supplemented_existing_information"], "adverse_circumstances": ["family_security_risk"], "continued_despite_known_risk": true, "volunteered_information": true, "frequency_of_extra_information": "often", "extra_information": "beyond_what_was_needed_to_prove_charges", "detailed_account": true, "account_description": ["credible", "reliable"]},
+      "fact_status": "established",
+      "evidence_quotes": ["During his first interviews with the Prosecution, Person P acknowledged responsibility for his actions and provided a detailed account of his conduct.", "Person P began cooperating with the Prosecution during his earliest interviews.", "Person P's cooperation with the Prosecution was spontaneous and substantial.", "Person P responded honestly, discussed his own actions without reluctance, and helped investigators corroborate, clarify, and supplement information the investigators already possessed.", "Person P continued to cooperate with the Prosecution despite knowing that his cooperation could increase security risks to his family.", "Person P often volunteered information beyond what was needed to prove the charges, and his account of his conduct was described as credible and reliable."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "admission_of_guilt",
+      "fact_text": "After his first prosecution interviews, Person P voluntarily made a full admission of guilt covering every form of liability charged.",
+      "factor_attributes_json": {"admission_scope": "complete", "full_admission": true, "timing": "early", "occasion": "after_first_prosecution_interviews", "before_confirmation_of_charges": true, "agreement_reached": true, "voluntary": true, "responsibility_accepted": true, "scope_of_liability": "every_form_charged", "consulted_counsel": true, "understood_consequences": true, "proceedings_shortened": true, "shortening": "substantial", "witness_burden_reduced": true, "victim_burden_reduced": true, "burden_reduced": "participation_in_lengthy_hearings", "existing_evidence_of_involvement": "overwhelming"},
+      "fact_status": "established",
+      "evidence_quotes": ["After his first interviews with the Prosecution, Person P made a full admission of guilt.", "An agreement concerning Person P's admission of guilt was reached before the confirmation of charges, substantially shortening the proceedings and reducing the need for witnesses and victims to participate in lengthy hearings.", "Person P's admission of guilt occurred in a case in which overwhelming evidence of Person P’s involvement already existed.", "Person P made his admission of guilt voluntarily, after consulting his counsel and with an understanding of the consequences of the admission, and Person P accepted every form of liability charged."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "role_preparedness",
+      "fact_text": "The Defense argued that Person P was inadequately prepared to lead Organization O.",
+      "factor_attributes_json": {"source": "defense", "supporting_evidence": false, "role": "head_of_organization_o", "preparedness": "inadequate"},
+      "fact_status": "alleged",
+      "evidence_quotes": ["Person P's Defense argued that Person P had not been adequately prepared for the responsibilities associated with leading Organization O, but no supporting evidence was offered for the claim that Person P had not been adequately prepared."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "The Defense argued that Person P acted within an organized group whose other members made the initial decision.",
+      "factor_attributes_json": {"source": "defense", "claim": "acted_within_organized_group", "initial_decision_makers": "other_group_members"},
+      "fact_status": "alleged",
+      "evidence_quotes": ["Person P's Defense argued that Person P acted within an organized group whose other members had made the initial decision to destroy the sites."]
+    },
+    {
+      "factor_family": "rehabilitation_and_reintegration",
+      "factor_subtype": "rehabilitation_or_reintegration_prospects",
+      "fact_text": "The Defense predicted successful reintegration based on Person P's admission of guilt and cooperation.",
+      "factor_attributes_json": {"source": "defense", "assessment_source": "defense", "prognosis": "likely_successful_reintegration", "basis": ["admission_of_guilt", "cooperation"]},
+      "fact_status": "alleged",
+      "evidence_quotes": ["Person P's Defense argued that his admission of guilt and cooperation indicated that Person P was likely to reintegrate successfully into society."]
+    },
+    {
+      "factor_family": "conduct_during_offense",
+      "factor_subtype": "organizational_role",
+      "fact_text": "The Prosecution argued that Person P abused his position as head of Organization O.",
+      "factor_attributes_json": {"source": "prosecution", "role": "head_of_organization_o", "conduct_claimed": "abuse_of_position"},
+      "fact_status": "alleged",
+      "evidence_quotes": ["The Prosecution argued that Person P had abused his position as head of Organization O."]
+    },
+    {
+      "factor_family": "offense_gravity",
+      "factor_subtype": "victim_harm",
+      "fact_text": "The Prosecution referred to multiple victims affected by the crime.",
+      "factor_attributes_json": {"source": "prosecution", "victims_affected": "multiple"},
+      "fact_status": "alleged",
+      "evidence_quotes": ["The Prosecution argued that the fact that the crime affected multiple victims was an aggravating circumstance."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "remorse",
+      "fact_text": "Person P publicly expressed regret and pain over the harm his conduct caused, first doing so on the first day of trial.",
+      "factor_attributes_json": {"expression": "regret", "expressed_pain": true, "public": true, "separate_from_admission": true, "victim_focused_explanation": true, "affected": ["family", "local_community", "victims", "country_c", "others_affected_by_destruction"], "timing": "first_day_of_trial", "promised_not_to_repeat_conduct": true, "urged_others_not_to_repeat_conduct": true, "said_would_accept_courts_judgment": true},
+      "fact_status": "established",
+      "evidence_quotes": ["Separately from his admission of guilt, Person P publicly expressed regret and pain concerning his conduct.", "Person P connected his regret to the harm caused to his family, the local community, victims, Country C, and others affected by the destruction.", "Person P promised not to engage in similar conduct again and urged others not to engage in similar conduct.", "Person P first expressed regret and pain concerning his conduct on the first day of his trial, and Person P said that Person P would accept the court's judgment."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "victim_empathy",
+      "fact_text": "Person P expressed empathy for victims and acknowledged their harm.",
+      "factor_attributes_json": {"expression": "empathy", "harm_acknowledged": true, "associated_action": "offered_to_reimburse_cost_of_damaged_door"},
+      "fact_status": "established",
+      "evidence_quotes": ["Person P expressed empathy toward the victims and acknowledged the harm the victims had suffered.", "As an action associated with Person P's expression of empathy toward the victims, Person P offered to reimburse the cost of a door damaged during the destruction of one of the religious buildings."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "compensation",
+      "fact_text": "Person P offered to reimburse the cost of a damaged door; completion of reimbursement was not established.",
+      "factor_attributes_json": {"offered": true, "object": "cost_of_door_damaged_during_destruction_of_religious_building", "associated_with": "expression_of_victim_empathy", "completion_status": "not_established"},
+      "fact_status": "established",
+      "evidence_quotes": ["As an action associated with Person P's expression of empathy toward the victims, Person P offered to reimburse the cost of a door damaged during the destruction of one of the religious buildings.", "The available information establishes that Person P made the offer to reimburse the cost of the door but does not establish that reimbursement was completed."]
+    },
+    {
+      "factor_family": "post_offense_conduct",
+      "factor_subtype": "victim_empathy",
+      "fact_text": "The victims' legal representative disputed that Person P expressed empathy toward victims.",
+      "factor_attributes_json": {"source": "legal_representative_of_victims", "claim": "contested_victim_empathy"},
+      "fact_status": "alleged",
+      "evidence_quotes": ["The legal representative of the victims disputed that Person P had expressed empathy toward the victims."]
+    }
+  ],
+  "unmapped_facts": []
+}

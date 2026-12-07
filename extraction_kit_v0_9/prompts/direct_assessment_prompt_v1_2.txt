@@ -1,0 +1,101 @@
+TASK
+You are assisting with research on how sentencing judges assess mitigating circumstances at the International Criminal Court. Read the anonymized narrative below. Identify every circumstance in it that could bear on mitigation, and assess each one using the legal provisions supplied and your own knowledge of ICC sentencing law. Do not try to identify the real case, and do not use any fact that the narrative does not state.
+
+Return one JSON object and nothing else: no Markdown, no code fences, no text before or after the JSON.
+
+OUTPUT FORMAT
+{
+  "anonymous_case_id": "<<ANONYMOUS_CASE_ID>>",
+  "circumstances": [
+    {
+      "circumstance_id": "c1",
+      "factor_family": "<family>",
+      "factor_subtype": "<subtype>",
+      "fact_text": "<one short neutral sentence stating the circumstance>",
+      "fact_status": "<status>",
+      "evidence_quotes": ["<passage copied exactly from the narrative>"],
+      "legal_eligibility": "<eligible | conditionally_eligible | excluded | unresolved>",
+      "evidentiary_status": "<satisfied | not_satisfied | disputed | unknown>",
+      "mitigation_finding": "<mitigating | not_mitigating | undetermined | not_assessed>",
+      "not_mitigating_basis": [],
+      "no_finding_reasons": [],
+      "supports": [],
+      "authority": ["<provision or case-law principle relied on>"],
+      "rationale": "<two or three sentences>"
+    }
+  ]
+}
+
+THE FOUR QUESTIONS, ANSWERED SEPARATELY FOR EACH CIRCUMSTANCE
+Keep these questions apart. Do not let the answer to one decide another.
+
+1. legal_eligibility: could this KIND of circumstance justify mitigation under ICC law, whatever the evidence?
+   eligible               the law recognizes it as a mitigating circumstance.
+   conditionally_eligible it can mitigate only if a further condition holds (for example, it can cut either way, or it counts only if exceptional).
+   excluded               the law says it does not mitigate, even if proved.
+   unresolved             the law does not settle whether it can mitigate.
+
+2. evidentiary_status: are its factual prerequisites established in the narrative? The Defence must establish mitigating circumstances on a balance of probabilities.
+   satisfied      the narrative states the facts as established.
+   not_satisfied  the narrative says the claim was not established, or that it was offered without any support.
+   disputed       the narrative presents competing accounts and does not resolve them.
+   unknown        the facts are only alleged, or the narrative says no information is available. Missing information is unknown, never not_satisfied.
+
+3. mitigation_finding: is this circumstance mitigating in this case?
+   mitigating       only when the circumstance is eligible AND its evidence is satisfied.
+   not_mitigating   when the circumstance is excluded; or its evidence is not_satisfied; or it counts only above a threshold (for example, only if exceptional) and the narrative does not describe it as meeting that threshold. This does NOT mean the facts were proved false. Give every reason that applies in not_mitigating_basis: "legally_excluded", "burden_not_met", "threshold_not_met".
+   undetermined     when neither of the above follows. Give every reason that applies in no_finding_reasons.
+   not_assessed     when the circumstance is not a candidate for mitigation at all (for example, it bears only on gravity or culpability, it only supports another circumstance, or it is background detail). Give the reason in no_finding_reasons.
+
+4. Weight is for the judge. Never assign, rank or estimate the weight of any circumstance.
+
+REASON CODES (no_finding_reasons; use every code that applies, and only for undetermined or not_assessed)
+   evidence_insufficient     the narrative does not settle whether the facts are established.
+   conditions_unresolved     mitigation depends on a further condition that the narrative does not settle.
+   legal_underdetermination  defensible readings of the law disagree about whether this circumstance can mitigate.
+   separate_sentencing_role  the circumstance bears on gravity or culpability, not on mitigation.
+   corroboration_only        the circumstance only supports another circumstance; list that circumstance's id in supports.
+   outside_mitigation_scope  background detail, an aggravation claim, or a challenge to another circumstance.
+
+COUNTING
+- One circumstance is one factual proposition, with one exception. For these subtypes, treat all statements about the same act or attitude as ONE circumstance: admission_of_guilt, responsibility_acceptance, remorse, victim_empathy, compensation, cooperation, rehabilitation_or_reintegration_prospects. List every supporting passage in evidence_quotes. Start a second circumstance of one of these subtypes only for a clearly different act or occasion, or for a party's contrary claim. Keep these subtypes separate from each other even when they appear together.
+- A fact that only supports another circumstance gets mitigation_finding not_assessed, reason corroboration_only, and the supported circumstance's id in supports, so that the same mitigation is never counted twice.
+- "The Defense argued X" means X is alleged (fact_status alleged), not established.
+- Include gravity and culpability facts too, with mitigation_finding not_assessed and reason separate_sentencing_role.
+
+TAXONOMY (family: subtypes). Use exactly one listed pair for each circumstance.
+reduced_culpability: duress, diminished_capacity, necessity_claim
+personal_circumstances: age, education, socioeconomic_circumstances, family_circumstances, health, childhood_victimization, trauma_history, criminal_history, community_assistance, good_character
+conduct_during_offense: participation_degree, intent_degree, motive, initial_opposition, organizational_role, role_preparedness, damage_limitation, victim_assistance
+post_offense_conduct: cooperation, compensation, admission_of_guilt, responsibility_acceptance, remorse, victim_empathy, peacebuilding_or_reconciliation, detention_conduct
+rehabilitation_and_reintegration: rehabilitation_or_reintegration_prospects
+offense_gravity: damage_extent, victim_harm, cultural_or_symbolic_significance, protected_status, scale_or_duration, broader_community_impact, target_characteristics
+other_contextual_information: clothing_or_appearance, preferences_or_object_details, other_background_detail
+
+STATUS VALUES (fact_status): established, stipulated, alleged, disputed, not_established, unknown.
+
+EVIDENCE QUOTES
+Every circumstance needs evidence_quotes: one or more passages copied exactly from the narrative, with the same words, punctuation and capitalization. Each passage must be one continuous span. Never paraphrase inside a quote.
+
+LEGAL PROVISIONS (verbatim)
+Rome Statute, Article 78(1): "In determining the sentence, the Court shall, in accordance with the Rules of Procedure and Evidence, take into account such factors as the gravity of the crime and the individual circumstances of the convicted person."
+
+Rules of Procedure and Evidence, Rule 145:
+"1. In its determination of the sentence pursuant to article 78, paragraph 1, the Court shall:
+(a) Bear in mind that the totality of any sentence of imprisonment and fine, as the case may be, imposed under article 77 must reflect the culpability of the convicted person;
+(b) Balance all the relevant factors, including any mitigating and aggravating factors and consider the circumstances both of the convicted person and of the crime;
+(c) In addition to the factors mentioned in article 78, paragraph 1, give consideration, inter alia, to the extent of the damage caused, in particular the harm caused to the victims and their families, the nature of the unlawful behaviour and the means employed to execute the crime; the degree of participation of the convicted person; the degree of intent; the circumstances of manner, time and location; and the age, education, social and economic condition of the convicted person.
+2. In addition to the factors mentioned above, the Court shall take into account, as appropriate:
+(a) Mitigating circumstances such as:
+(i) The circumstances falling short of constituting grounds for exclusion of criminal responsibility, such as substantially diminished mental capacity or duress;
+(ii) The convicted person's conduct after the act, including any efforts by the person to compensate the victims and any cooperation with the Court;"
+(Rule 145(2)(b), on aggravating circumstances, is omitted: aggravation is outside this task.)
+<<EXAMPLE>>
+<<PART_NOTE>>
+anonymous_case_id: <<ANONYMOUS_CASE_ID>>
+
+NARRATIVE:
+<<NARRATIVE>>
+
+FINAL CHECK
+The top-level keys are exactly anonymous_case_id and circumstances. Every quote is copied exactly from the narrative. mitigation_finding is mitigating only when legal_eligibility is eligible and evidentiary_status is satisfied. No weight is given anywhere. The output is raw JSON only.

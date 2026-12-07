@@ -1,0 +1,14 @@
+{
+  "_comment": "GPT-5.4 dated snapshot at reasoning effort medium (2026-11-23). Identical to api_models_gpt54.json except reasoning_effort, so the comparison with the default (none) runs changes one thing only.",
+  "gpt54med": {
+    "provider": "openai",
+    "model": "gpt-5.4-2026-03-05",
+    "max_output_tokens": 25000,
+    "temperature": null,
+    "seed": null,
+    "json_mode": false,
+    "reasoning_effort": "medium",
+    "endpoint": null,
+    "extra_body": {}
+  }
+}
