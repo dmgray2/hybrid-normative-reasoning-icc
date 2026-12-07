@@ -1,0 +1,63 @@
+{
+  "runner": "run_api_extraction.py v1.1",
+  "model_name": "gemini",
+  "provider": "gemini",
+  "requested_model": "gemini-4-argon",
+  "url": "https://generativelanguage.googleapis.com/v1beta/models/gemini-4-argon:generateContent",
+  "settings": {
+    "generationConfig": {
+      "maxOutputTokens": 25000,
+      "responseMimeType": "application/json",
+      "thinkingConfig": {
+        "thinkingLevel": "medium"
+      }
+    }
+  },
+  "variant_id": "BASE_N",
+  "anonymous_case_id": "10001",
+  "part": 1,
+  "n_parts": 1,
+  "replicate": 2,
+  "formatted_run": "formatted_prompts/direct_v1_2_base",
+  "messages_file": "formatted_prompts/direct_v1_2_base/BASE_N/gpt-api/part_1_of_1.json",
+  "prompt_template_file": "extraction_kit_v0_9/prompts/direct_assessment_prompt_v1_2.txt",
+  "prompt_template_sha256": "c4288f9b4c17a33013883d9bf3801210aa705e36b917bb7a0616837611b585fb",
+  "prompt_text_sha256": "d29735f80770b2877faa750634ce59ab3d18f7082c6e422566a69a0db43c21e2",
+  "narrative_part_sha256": "bcf4091d438d6279b6f0ea5a597f964c3ef687cd927a0163cfb515035256a590",
+  "started": "2026-11-30T00:52:39+00:00",
+  "finished": "2026-11-30T00:54:52+00:00",
+  "elapsed_s": 132.24,
+  "http_status": 200,
+  "attempts": 1,
+  "error": null,
+  "finish_reason": "STOP",
+  "truncated": false,
+  "reported_model": "gemini-4-argon",
+  "usage": {
+    "promptTokenCount": 3767,
+    "candidatesTokenCount": 10584,
+    "totalTokenCount": 14351,
+    "cachedContentTokenCount": 1713,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 3767
+      }
+    ],
+    "cacheTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 1713
+      }
+    ],
+    "candidatesTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 10584
+      }
+    ],
+    "serviceTier": "standard"
+  },
+  "output_file": "runs_api/gemini4argonmed_direct_v1_2/BASE_N/gemini/part_1_of_1.rep_2.txt",
+  "output_sha256": "262cfc6025235b5572dc860f271a341076a9a09003ba884160e7b8c2cc8181ed"
+}

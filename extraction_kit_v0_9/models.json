@@ -1,0 +1,11 @@
+{
+  "_comment": "Public copy (2026-12-05): only the two API entries are kept; the seven open-weight entries (SaulLM, Mistral, Mixtral, Qwen, Llama) were removed because no open-weight model was run for the paper. API entries need no chat template: format_prompts.py writes one messages JSON file per narrative, and the prompt text is the same for every API entry. The GPT and Gemini runs used the gpt-api files.",
+  "gpt-api": {
+    "api": true,
+    "notes": "No template: the script writes a messages JSON file to send through the OpenAI API."
+  },
+  "claude-api": {
+    "api": true,
+    "notes": "No template: the script writes a messages JSON file to send through the Anthropic API."
+  }
+}
