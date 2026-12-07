@@ -1,6 +1,0 @@
-model,requested_model,served_model,hybrid_finding_acc_C,hybrid_finding_acc_D,hybrid_finding_acc_N,hybrid_finding_acc_mean,hybrid_finding_acc_excl_judgment_mean,hybrid_macro_f1_mean,hybrid_gold_rows_missed_mean_of_48,hybrid_answers,factors_extracted_mean,thinking_tokens_extraction_mean,thinking_tokens_n,direct_finding_acc_C,direct_finding_acc_D,direct_finding_acc_N,direct_finding_acc_mean,direct_finding_acc_excl_judgment_mean,direct_macro_f1_mean,direct_gold_rows_missed_mean_of_48,direct_answers,thinking_tokens_direct_mean,thinking_tokens_direct_n,candidates_tokens_direct_mean
-gemini36_medium,gemini-3.5-flash,gemini-3.6-flash,0.98,1.0,0.98,0.987,1.0,0.988,7.6,9,39.3,9249,9,,,,,,,,0,,0,
-gemini38_medium,gemini-3.8-flash,gemini-3.8-flash,1.0,1.0,0.98,0.993,0.991,0.995,2.6,9,46.0,6554,9,,,,,,,,0,,0,
-gemini4neon_medium,gemini-4-neon,gemini-4-neon,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9,51.4,10854,9,,,,,,,,0,,0,
-gemini4argon_medium,gemini-4-argon,gemini-4-argon,1.0,1.0,1.0,1.0,1.0,0.99,0.8,9,42.2,,0,0.667,0.627,0.549,0.614,0.833,0.643,0.0,9,,0,10523
-gemini4hydrogen_medium,gemini-4-hydrogen,gemini-4-hydrogen,1.0,1.0,1.0,1.0,1.0,1.0,1.0,9,44.3,9417,9,,,,,,,,0,,0,

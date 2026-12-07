@@ -1,5 +1,0 @@
-model,hybrid_finding_acc_C,hybrid_finding_acc_D,hybrid_finding_acc_N,hybrid_finding_acc_mean,hybrid_finding_acc_excl_judgment_mean,hybrid_macro_f1_mean,hybrid_gold_rows_missed_mean_of_48,hybrid_answers,direct_finding_acc_C,direct_finding_acc_D,direct_finding_acc_N,direct_finding_acc_mean,direct_finding_acc_excl_judgment_mean,direct_macro_f1_mean,direct_gold_rows_missed_mean_of_48,direct_answers,factors_extracted_mean,extraction_answers,reasoning_tokens_extraction_mean,reasoning_tokens_direct_mean,completion_tokens_direct_mean
-gpt54_none,0.902,0.98,1.0,0.961,0.991,0.98,6.0,9,0.627,0.471,0.51,0.536,0.648,0.542,6.8,9,47.7,9,0,0,7983
-gpt54_medium,1.0,0.98,0.961,0.98,0.972,0.972,3.0,9,0.451,0.471,0.431,0.451,0.565,0.508,9.0,9,42.3,9,13527,12400,19364
-sol_medium,1.0,1.0,0.98,0.993,0.991,0.907,0.0,9,0.588,0.569,0.588,0.582,0.75,0.567,0.0,9,81.6,9,152,807,19205
-astra_medium,1.0,1.0,1.0,1.0,1.0,0.917,0.0,9,0.726,0.667,0.745,0.712,0.75,0.72,0.0,9,79.4,9,0,74,13639
